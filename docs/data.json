@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:05:11.740684+00:00",
+ "updated": "2026-11-28T21:56:39.718915+00:00",
  "meter": {
   "outlets": 37,
   "regions": 11,
@@ -8,54 +8,74 @@
  },
  "stories": [
   {
-   "title": "Abiodun mourns Senator Adebule, says Nigeria has lost a distinguished voice",
-   "link": "https://www.premiumtimesng.com/news/928649-abiodun-mourns-senator-adebule-says-nigeria-has-lost-a-distinguished-voice.html",
+   "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+   "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9945
+  },
+  {
+   "title": "Akwa Ibom Auditor-General\u2019s office underfunded, unable to audit key agencies, CSO alleges",
+   "link": "https://www.premiumtimesng.com/regional/south-south-regional/928685-akwa-ibom-auditor-generals-office-underfunded-unable-to-audit-key-agencies-cso-alleges.html",
    "outlet": "Premium Times",
    "region": "Africa",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9975
+   "score": 0.9943
   },
   {
-   "title": "Mexico\u2019s week in review: Arrests in Sinaloa, a complaint to Washington and a first taste of winter",
-   "link": "https://mexiconewsdaily.com/news/mexico-week-in-review-sinaloa-arrests-winter-storm/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9947
-  },
-  {
-   "title": "'Over 30 killed' \u2014 Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-   "link": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9926
-  },
-  {
-   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-   "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+   "title": "Afghan school rocked by deadly blast",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
    "outlet": "Al Jazeera",
    "region": "Middle East",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9922
+   "score": 0.9845
   },
   {
-   "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-   "link": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+   "title": "Russia attacks Odesa infrastructure, destroying Ukrainian grain on Holodomor Remembrance Day",
+   "link": "https://kyivindependent.com/russia-attacks-odesa-infrastructure-destroying-ukrainian-grain-on-holodomor-remembrance-day/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9823
+  },
+  {
+   "title": "From the archive: What to do when you lose your dog in Mexico \u2014 A reunion chronicle",
+   "link": "https://mexiconewsdaily.com/mexico-living/from-the-archive-lose-your-dog/",
+   "outlet": "Mexico News Daily",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9763
+  },
+  {
+   "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+   "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
    "outlet": "Phys.org",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9906
+   "score": 0.9761
+  },
+  {
+   "title": "\u2018Worthless\u2019 Chinese Coins in Shoebox Sell for $36k After Plumed Hat is Spotted \u2013 \u2018The Ultimate Sleeper\u2019",
+   "link": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+   "outlet": "Good News Network",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9591
   },
   {
    "title": "El Ni\u00f1o climate effects will test political borders, highlight the right to migrate",
@@ -65,7 +85,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9684
+   "score": 0.9353
   },
   {
    "title": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say",
@@ -75,7 +95,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9517
+   "score": 0.9194
   },
   {
    "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
@@ -85,7 +105,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9394
+   "score": 0.9078
   },
   {
    "title": "8 years after a deadly wildfire, young families are returning to this California school district",
@@ -95,7 +115,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9394
+   "score": 0.9078
   },
   {
    "title": "Report: Inside the Horror of Saudi Arabia\u2019s Kafala System",
@@ -105,7 +125,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9375
+   "score": 0.9061
   },
   {
    "title": "Falklands Legislative Assembly welcomes tribunal decision: \u201cA good day for the Falkland Islands\u201d",
@@ -115,7 +135,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9322
+   "score": 0.901
   },
   {
    "title": "China\u2019s floating-bridge drills don\u2019t test a full Taiwan assault",
@@ -125,27 +145,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9249
-  },
-  {
-   "title": "Today in Supreme Court History: November 28, 1872",
-   "link": "https://reason.com/volokh/2026/11/28/today-in-supreme-court-history-november-28-1872-8/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9172
-  },
-  {
-   "title": "7 Pro Tips to Get More Out of the Google Health App",
-   "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9171
+   "score": 0.8941
   },
   {
    "title": "Journalists Could Be Forced to Out Their Sources Unless the Supreme Court Steps In",
@@ -155,7 +155,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9084
+   "score": 0.8785
+  },
+  {
+   "title": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback",
+   "link": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8766
   },
   {
    "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
@@ -165,7 +175,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8957
+   "score": 0.8665
   },
   {
    "title": "What\u2019s behind the great sex recession?",
@@ -175,7 +185,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8949
+   "score": 0.8658
   },
   {
    "title": "Indonesia\u2019s Mama Aleta: Don\u2019t wait for permission to protect Mother Nature",
@@ -185,7 +195,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8806
+   "score": 0.8522
   },
   {
    "title": "Will my glacier go extinct? Interview with Lander Van Tricht",
@@ -195,7 +205,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8768
+   "score": 0.8486
   },
   {
    "title": "PUBLIC ACCOUNTABILITY OP-ED: Cape Town\u2019s baboons \u2014 the rising cost of deciding without independent ethical review",
@@ -205,7 +215,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8504
+   "score": 0.8236
   },
   {
    "title": "What Do You Call an Animal That Can\u2019t Escalate, Disengage, or Negotiate?",
@@ -215,7 +225,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8464
+   "score": 0.8198
   },
   {
    "title": "Taiwan voters flaunt their political colours ahead of local polls",
@@ -225,17 +235,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.837
-  },
-  {
-   "title": "What Happens When Winter Is No Longer Cold?",
-   "link": "https://thetyee.ca/Culture/2026/11/27/Nuisance-Bear-Film-Human-Animal-Relations-Warming-Planet/",
-   "outlet": "The Tyee",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8148
+   "score": 0.811
   },
   {
    "title": "DPP gains ground as KMT holds Taipei",
@@ -248,6 +248,16 @@
    "score": 0.8096
   },
   {
+   "title": "What Happens When Winter Is No Longer Cold?",
+   "link": "https://thetyee.ca/Culture/2026/11/27/Nuisance-Bear-Film-Human-Animal-Relations-Warming-Planet/",
+   "outlet": "The Tyee",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7899
+  },
+  {
    "title": "In defense of Manchester City",
    "link": "https://unherd.com/2026/11/in-defence-of-man-city/?edition=us",
    "outlet": "UnHerd",
@@ -255,7 +265,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8006
+   "score": 0.7765
   },
   {
    "title": "APTN Nouvelles nationales \u2013 27 novembre 2026",
@@ -265,7 +275,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7958
+   "score": 0.772
   },
   {
    "title": "In the Shadow of the Afghanistan-Pakistan Border",
@@ -275,7 +285,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7688
+   "score": 0.7463
+  },
+  {
+   "title": "Tinubu approves Eastern gas pipeline, rail line, urges Ndigbo to vote for APC",
+   "link": "https://www.premiumtimesng.com/regional/ssouth-east/928679-tinubu-approves-eastern-gas-pipeline-rail-line-urges-ndigbo-to-vote-for-apc.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9853
   },
   {
    "title": "South Africa: Joburg Women Lead March Against Pie Act Amendments",
@@ -285,17 +305,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7506
+   "score": 0.7291
   },
   {
-   "title": "SNEPCo, ExxonMobil, Chevron executives to headline PNC 2026 panels on gas, deepwater, tech, investment",
-   "link": "https://www.premiumtimesng.com/promoted/928645-snepco-exxonmobil-chevron-executives-to-headline-pnc-2026-panels-on-gas-deepwater-tech-investment.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
+   "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
+   "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9965
+   "score": 0.9676
   },
   {
    "title": "How Russian soldiers are escaping Putin\u2019s war. Five deserters recount their journeys across borders, through forests with bears, and over the English Channel.",
@@ -305,17 +325,37 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7433
+   "score": 0.7223
   },
   {
-   "title": "The MND News Quiz of the Week: November 28th",
-   "link": "https://mexiconewsdaily.com/mnd-intelligence/mnd-news-quiz-november-28th/",
+   "title": "Mexico\u2019s week in review: Arrests in Sinaloa, a complaint to Washington and a first taste of winter",
+   "link": "https://mexiconewsdaily.com/news/mexico-week-in-review-sinaloa-arrests-winter-storm/",
    "outlet": "Mexico News Daily",
    "region": "Latin America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9867
+   "score": 0.9602
+  },
+  {
+   "title": "'Over 30 killed' \u2014 Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
+   "link": "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9582
+  },
+  {
+   "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
+   "link": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+   "outlet": "Phys.org",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9563
   },
   {
    "title": "Week in Review: Between Transformation and Evolution",
@@ -325,47 +365,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.737
+   "score": 0.7162
   },
   {
-   "title": "How learning on the land is bringing back traditional food knowledge and healing",
-   "link": "https://phys.org/news/2026-11-traditional-food-knowledge.html",
-   "outlet": "Phys.org",
+   "title": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
+   "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+   "outlet": "Good News Network",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9825
-  },
-  {
-   "title": "Dozens reported killed in series of Myanmar air attacks",
-   "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9803
-  },
-  {
-   "title": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
-   "link": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9798
-  },
-  {
-   "title": "Tamil Nadu: Ceremonial lamp lit at disputed pillar atop Madurai hill after SC order",
-   "link": "https://scroll.in/latest/1097399/tamil-nadu-ceremonial-lamp-lit-at-dispute-pillar-atop-madurai-hill-after-sc-order?utm_source=rss&utm_medium=public",
-   "outlet": "Scroll.in",
-   "region": "South Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9543
+   "score": 0.9353
   },
   {
    "title": "California\u2019s philanthropic funders need to give bravely to counteract federal cuts",
@@ -375,7 +385,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7142
+   "score": 0.6947
   },
   {
    "title": "Gas plants, battery storage and now a data centre: inside Napanee\u2019s unknown energy boom",
@@ -385,7 +395,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7142
+   "score": 0.6947
+  },
+  {
+   "title": "Tamil Nadu: Ceremonial lamp lit at disputed pillar atop Madurai hill after SC order",
+   "link": "https://scroll.in/latest/1097399/tamil-nadu-ceremonial-lamp-lit-at-dispute-pillar-atop-madurai-hill-after-sc-order?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.922
   },
   {
    "title": "How are local Colorado merchants are competing with AI this holiday? They\u2019re not.",
@@ -395,17 +415,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7004
-  },
-  {
-   "title": "German Christian-Democrats Go Cold on LGBTQ Rights",
-   "link": "https://jacobin.com/2026/11/germany-cdu-afd-gender-sexuality-conservatism",
-   "outlet": "Jacobin",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9337
+   "score": 0.6817
   },
   {
    "title": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
@@ -415,7 +425,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9318
+   "score": 0.9007
+  },
+  {
+   "title": "7 Pro Tips to Get More Out of the Google Health App",
+   "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8867
   },
   {
    "title": "Rappler Live Jam: ALAMAT",
@@ -425,17 +445,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9171
-  },
-  {
-   "title": "Swift Saw the Secrets of Space Before Falling to Earth",
-   "link": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9117
+   "score": 0.8867
   },
   {
    "title": "Making Peace With a Himalayan \u2018Ghost\u2019",
@@ -445,7 +455,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6809
+   "score": 0.6632
   },
   {
    "title": "For Sale: Custom Space Program, Ready to Launch",
@@ -455,17 +465,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6808
-  },
-  {
-   "title": "Adam Smith's Simple Formula Explains Argentina's Rise, Fall, and Comeback",
-   "link": "https://reason.com/2026/11/28/a-peaceful-easy-and-tolerable-argentina/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9064
+   "score": 0.6631
   },
   {
    "title": "The Climate Hero Hiding Beneath the Ocean\u2019s Surface",
@@ -475,7 +475,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8948
+   "score": 0.8656
   },
   {
    "title": "Populism vs anti-populism: the great political divide of our time",
@@ -485,7 +485,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8844
+   "score": 0.8558
   },
   {
    "title": "Russia wants to build a new security framework to end the war. This is why it won\u2019t work",
@@ -495,7 +495,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6409
+   "score": 0.6253
   },
   {
    "title": "Have the Democrats Learned Their Lesson?",
@@ -505,27 +505,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8461
-  },
-  {
-   "title": "Rumi is one of America\u2019s most popular poets",
-   "link": "https://asiatimes.com/2026/11/rumi-is-one-of-americas-most-popular-poets/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8187
-  },
-  {
-   "title": "The Canadian Transformation of Paul Theroux",
-   "link": "https://thetyee.ca/Culture/2026/11/27/Canadian-Transformation-of-Paul-Theroux/",
-   "outlet": "The Tyee",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8103
+   "score": 0.8195
   },
   {
    "title": "Nuclear energy referendum passes with 7 million \u2018yes\u2019 votes",
@@ -538,6 +518,26 @@
    "score": 0.8096
   },
   {
+   "title": "Rumi is one of America\u2019s most popular poets",
+   "link": "https://asiatimes.com/2026/11/rumi-is-one-of-americas-most-popular-poets/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7936
+  },
+  {
+   "title": "The Canadian Transformation of Paul Theroux",
+   "link": "https://thetyee.ca/Culture/2026/11/27/Canadian-Transformation-of-Paul-Theroux/",
+   "outlet": "The Tyee",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7857
+  },
+  {
    "title": "Hong Kong\u2019s top court quashes autistic man\u2019s conviction for flag desecration citing his condition",
    "link": "https://hongkongfp.com/2026/11/28/hong-kongs-top-court-quashes-autistic-mans-conviction-for-flag-desecration-citing-his-condition/",
    "outlet": "Hong Kong Free Press",
@@ -545,7 +545,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8059
+   "score": 0.7815
   },
   {
    "title": "Israeli Forces Arrest American Human Rights Worker Mel Duncan in the West Bank",
@@ -555,7 +555,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8044
+   "score": 0.7801
   },
   {
    "title": "The phony war for Trump\u2019s crown",
@@ -565,7 +565,27 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8005
+   "score": 0.7763
+  },
+  {
+   "title": "\"His Majesty\"'s \"International Common Law Court of Justice\" Threat to \"Illuminati Police Forces\" Was Criminally Punishable",
+   "link": "https://reason.com/volokh/2026/11/27/his-majestys-international-common-law-court-of-justice-threat-to-illuminati-police-forces-was-criminally-punishable/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7729
+  },
+  {
+   "title": "In Europe, Too, Amazon\u2019s Warehouses Are a Dystopia",
+   "link": "https://jacobin.com/2026/11/amazon-warehouses-europe-worker-surveillance",
+   "outlet": "Jacobin",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7698
   },
   {
    "title": "LOCAL ELECTIONS 2026: Mashaba\u2019s manoeuvres win the day as ANC-ActionSA claim Gauteng, leaving DA in the cold",
@@ -575,7 +595,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7925
+   "score": 0.7688
   },
   {
    "title": "Officer who shot Neqotkuk First Nation man six times not charged",
@@ -585,27 +605,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.789
-  },
-  {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.584
-  },
-  {
-   "title": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
-   "link": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.7678
+   "score": 0.7655
   }
  ]
 }
