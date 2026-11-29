@@ -11,10 +11,10 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 1",
+  "error": null,
   "baseline": false
  },
  {
@@ -39,7 +39,7 @@
   "name": "AllAfrica",
   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
   "ok": true,
-  "items": 33,
+  "items": 32,
   "undated_or_future": 0,
   "error": null,
   "baseline": false
@@ -56,10 +56,10 @@
  {
   "name": "Rappler",
   "url": "https://www.rappler.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 10,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": null,
   "baseline": false
  },
  {
@@ -209,10 +209,10 @@
  {
   "name": "Hakai Magazine",
   "url": "https://hakaimagazine.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: mismatched tag: line 93, column 2",
+  "error": null,
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 26,
+  "items": 22,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
