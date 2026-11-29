@@ -75,8 +75,8 @@
   "name": "Taipei Times",
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
-  "items": 38,
-  "undated_or_future": 0,
+  "items": 48,
+  "undated_or_future": 48,
   "error": null,
   "baseline": false
  },
@@ -362,10 +362,10 @@
  {
   "name": "The Narwhal",
   "url": "https://thenarwhal.ca/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 11,
   "undated_or_future": 0,
-  "error": "ParseError: mismatched tag: line 93, column 2",
+  "error": null,
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 24,
+  "items": 25,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -489,7 +489,7 @@
   "name": "New York Times",
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
   "ok": true,
-  "items": 57,
+  "items": 58,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -534,7 +534,7 @@
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 17,
+  "items": 13,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
