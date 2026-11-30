@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:17:36.138458+00:00",
+ "updated": "2026-11-30T19:19:27.883009+00:00",
  "meter": {
   "outlets": 39,
   "regions": 11,
@@ -8,8 +8,8 @@
  },
  "stories": [
   {
-   "title": "THE CONVERSATION: Why we give flowers to those in grief",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-30-why-we-give-flowers-to-those-in-grief/",
+   "title": "AFTER THE BELL: Ratings boost, and cold, hard numbers brighten the gloom of SA\u2019s politics",
+   "link": "https://www.dailymaverick.co.za/article/2026-11-30-ratings-boost-and-cold-hard-numbers-brighten-the-gloom-of-sas-politics/",
    "outlet": "Daily Maverick",
    "region": "Africa",
    "also": [],
@@ -18,34 +18,174 @@
    "score": 1.0
   },
   {
-   "title": "High-level EU and NATO delegations arrive in Kyiv to discuss prosperity, post-war plans",
-   "link": "https://kyivindependent.com/high-level-eu-and-nato-delegations-arrive-in-kyiv-to-discuss-prosperity-post-war-plans/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
+   "title": "In The Hague, Duterte faces a world-class trial",
+   "link": "https://www.rappler.com/philippines/in-the-hague-duterte-faces-a-world-class-trial/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9986
+   "score": 0.9996
   },
   {
-   "title": "2027: Atiku accuses Tinubu of plot to block Northern presidential candidate",
-   "link": "https://www.premiumtimesng.com/regional/nwest/929072-2027-atiku-accuses-tinubu-of-plot-to-block-northern-presidential-candidate.html",
+   "title": "Escuelas de California dan marcha atr\u00e1s en la contrataci\u00f3n de profesores extranjeros debido a la incertidumbre sobre las tasas de visado",
+   "link": "https://calmatters.org/uncategorized/2026/11/escuelas-california-maestros-extranjeros-visa/?utm_medium=rss&utm_campaign=feed",
+   "outlet": "CalMatters",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9994
+  },
+  {
+   "title": "Osun govt denies diverting LG funds, blames APC for prolonged crisis",
+   "link": "https://www.premiumtimesng.com/news/top-news/929120-osun-govt-denies-diverting-lg-funds-blames-apc-for-prolonged-crisis.html",
    "outlet": "Premium Times",
    "region": "Africa",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9986
+   "score": 0.9973
   },
   {
-   "title": "Rare changes in our DNA can make a big difference in height",
-   "link": "https://phys.org/news/2026-11-rare-dna-big-difference-height.html",
+   "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
+   "link": "https://kyivindependent.com/ukraine-war-latest-russian-mechanized-assault-repelled-in-zaporizhzhia-oblast-military-says/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9966
+  },
+  {
+   "title": "Ukraine strips investigative news outlet of draft protections days after its editor alleges political intimidation",
+   "link": "https://meduza.io/en/news/2026/11/30/ukraine-strips-investigative-news-outlet-of-draft-protections-days-after-its-editor-alleges-political-intimidation",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9965
+  },
+  {
+   "title": "New light pollution measures devised to protect people and wildlife",
+   "link": "https://phys.org/news/2026-11-pollution-people-wildlife.html",
    "outlet": "Phys.org",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9964
+   "score": 0.996
+  },
+  {
+   "title": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+   "link": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
+   "outlet": "Atlas Obscura",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.996
+  },
+  {
+   "title": "Venezuela\u2019s transition journey: A narrative on the crucial role of the judiciary",
+   "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+   "outlet": "Global Voices",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9954
+  },
+  {
+   "title": "The Western left\u2019s sickening betrayal of Afghan women",
+   "link": "https://www.spiked-online.com/2026/11/30/the-western-lefts-sickening-betrayal-of-afghan-women/",
+   "outlet": "Spiked",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9951
+  },
+  {
+   "title": "3 pre-Columbian artifacts seized after being mailed back into Mexico from the US",
+   "link": "https://mexiconewsdaily.com/news/3-pre-columbian-artifacts-seized-after-mailed-back-into-mexico-from-us/",
+   "outlet": "Mexico News Daily",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9918
+  },
+  {
+   "title": "It\u2019s the End of the World as We Know It, and Everything\u2019s Fine",
+   "link": "https://jacobin.com/2026/11/kyle-harper-last-animal-review",
+   "outlet": "Jacobin",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9917
+  },
+  {
+   "title": "Smuggled Nvidia chips spur US curbs, fueling China\u2019s AI crunch",
+   "link": "https://asiatimes.com/2026/12/smuggled-nvidia-chips-spur-us-curbs-fueling-chinas-ai-crunch/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9903
+  },
+  {
+   "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+   "link": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9899
+  },
+  {
+   "title": "Ottawa is considering lifting its ban on Arctic offshore oil and gas. Here\u2019s what you need to know",
+   "link": "https://thenarwhal.ca/canada-2026-federal-budget-arctic-oil-drilling/?utm_source=rss",
+   "outlet": "The Narwhal",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9732
+  },
+  {
+   "title": "Brits May Soon Have To Pay a Government Fee for Watching Netflix",
+   "link": "https://reason.com/2026/11/30/brits-may-soon-have-to-pay-a-government-fee-for-watching-netflix/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9732
+  },
+  {
+   "title": "Ending malaria: Major scientific advances help reduce deaths but implementation is uneven",
+   "link": "https://scroll.in/article/1097134/ending-malaria-major-scientific-advances-help-reduce-deaths-but-implementation-is-uneven?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9656
+  },
+  {
+   "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+   "link": "https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902",
+   "outlet": "The Conversation",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9628
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won\u2019t Spend in Dem Presidential Primary \u2014 If AIPAC and Crypto Play By the Rules",
@@ -55,47 +195,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9963
+   "score": 0.9597
   },
   {
-   "title": "It\u2019s Time to Shut Down the Donroe Doctrine in Latin America",
-   "link": "https://jacobin.com/2026/11/donroe-doctrine-us-midterms",
-   "outlet": "Jacobin",
-   "region": "North America",
+   "title": "Taiwan Needs to Build Its Drone Arsenal Before a War Starts",
+   "link": "https://thediplomat.com/2026/12/taiwan-needs-to-build-its-drone-arsenal-before-a-war-starts/",
+   "outlet": "The Diplomat",
+   "region": "Asia-Pacific",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9944
-  },
-  {
-   "title": "Chasing Auroras in Northern Alberta",
-   "link": "https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9941
-  },
-  {
-   "title": "New Jersey Debates Legalizing Boycotts",
-   "link": "https://reason.com/2026/11/30/new-jersey-debates-legalizing-boycotts/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9917
-  },
-  {
-   "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-   "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9913
+   "score": 0.9591
   },
   {
    "title": "Iran War Day 276: Iran Threatens \u2018Greatest Economic Crisis of the Century\u2019 if U.S. Resumes Attacks",
@@ -105,7 +215,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9871
+   "score": 0.951
   },
   {
    "title": "Does Behavior Emerge From Beyond the Physical World?",
@@ -115,7 +225,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9869
+   "score": 0.9508
   },
   {
    "title": "3 Little Pigs Has New Home In Old Post Office Food Hall",
@@ -125,57 +235,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9812
-  },
-  {
-   "title": "\u2018Delimitation will give BJP a permanent majority\u2019: Yogendra Yadav",
-   "link": "https://scroll.in/video/1097437/delimitation-will-give-bjp-a-permanent-majority-yogendra-yadav?utm_source=rss&utm_medium=public",
-   "outlet": "Scroll.in",
-   "region": "South Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9783
-  },
-  {
-   "title": "The two-tier policing of British Muslims",
-   "link": "https://www.spiked-online.com/2026/11/30/the-two-tier-policing-of-british-muslims/",
-   "outlet": "Spiked",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9759
-  },
-  {
-   "title": "Happy birthday, Gael Garc\u00eda Bernal: 7 iconic roles that made him an international star",
-   "link": "https://mexiconewsdaily.com/culture/happy-birthday-gael-garcia-bernal/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.972
-  },
-  {
-   "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
-   "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.972
-  },
-  {
-   "title": "They show up when you call 911. Here\u2019s what they say about their own health",
-   "link": "https://calmatters.org/newsletter/emergency-medical-workers-mental-health/?utm_medium=rss&utm_campaign=feed",
-   "outlet": "CalMatters",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9719
+   "score": 0.9454
   },
   {
    "title": "Nigeria: Police Rescue Two Kidnap Victims, Arrest Kidnappers",
@@ -185,7 +245,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.966
+   "score": 0.9311
   },
   {
    "title": "Netanyahu presses Trump for a new strike on Iran before Democrats take control of Congress",
@@ -195,17 +255,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9648
-  },
-  {
-   "title": "Spain election: Europe\u2019s left-wing holdout lurches to the right",
-   "link": "https://theconversation.com/spain-election-europes-left-wing-holdout-lurches-to-the-right-296983",
-   "outlet": "The Conversation",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.955
+   "score": 0.9299
   },
   {
    "title": "Hong Kong\u2019s sparrow population hits record low, as NGO points to increase in glass buildings and rising temperatures",
@@ -215,7 +265,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9431
+   "score": 0.9095
   },
   {
    "title": "In Europe\u2019s Parliament, Far-Right Parties Collaborate to Boost Influence",
@@ -225,7 +275,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9402
+   "score": 0.9067
   },
   {
    "title": "Why ferrets are dying is a murder mystery for researchers in Colorado",
@@ -235,7 +285,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.94
+   "score": 0.9066
   },
   {
    "title": "New-to-science deep-sea shark species found in Indian Ocean",
@@ -245,7 +295,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9399
+   "score": 0.9064
   },
   {
    "title": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
@@ -255,7 +305,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.937
+   "score": 0.9037
   },
   {
    "title": "The GOP attacked his masculinity. James Talarico won over young Texas men anyway.",
@@ -265,7 +315,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.937
+   "score": 0.9037
   },
   {
    "title": "Trump Media Is in a World of Trouble",
@@ -275,17 +325,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.937
-  },
-  {
-   "title": "ICC deputy prosecutor: Duterte was central to drug war killings",
-   "link": "https://www.rappler.com/philippines/icc-deputy-prosecutor-rodrigo-duterte-central-drug-war-killings/",
-   "outlet": "Rappler",
-   "region": "Southeast Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9316
+   "score": 0.9037
   },
   {
    "title": "How to Vet a Nonprofit Before You Donate",
@@ -295,7 +335,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9258
+   "score": 0.8932
   },
   {
    "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
@@ -305,7 +345,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9258
+   "score": 0.8932
   },
   {
    "title": "Why this Atlantic hurricane season was utterly bonkers \u2014 in a good way",
@@ -315,7 +355,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9203
+   "score": 0.888
   },
   {
    "title": "Michael Tippett and His AI Media Machine",
@@ -325,37 +365,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9112
+   "score": 0.8794
   },
   {
-   "title": "Russian radio host Alexander Lunev returns to family in Prague after being jailed and fined over donations to Navalny\u2019s Anti-Corruption Foundation",
-   "link": "https://meduza.io/en/news/2026/11/30/russian-radio-host-alexander-lunev-returns-to-prague-after-being-jailed-and-fined-over-donations-to-navalny-s-anti-corruption-foundation",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
+   "title": "No word from Lai on Cabinet reshuffle yet: DPP caucus",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868665",
+   "outlet": "Taipei Times",
+   "region": "East Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9102
-  },
-  {
-   "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
-   "link": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9016
-  },
-  {
-   "title": "What Indonesia\u2019s Choice of ASEAN Secretary-General Will Signal",
-   "link": "https://thediplomat.com/2026/11/what-indonesias-choice-of-asean-secretary-general-will-signal/",
-   "outlet": "The Diplomat",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8376
+   "score": 0.8096
   },
   {
    "title": "How evangelicals crashed the GOP",
@@ -365,7 +385,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8273
+   "score": 0.8003
   },
   {
    "title": "7 ways to keep your house warm this winter and pay less for it",
@@ -375,107 +395,167 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8251
+   "score": 0.7981
   },
   {
-   "title": "MAC urges China to respect elections",
-   "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
-   "outlet": "Taipei Times",
-   "region": "East Asia",
+   "title": "Duterte pressured police to kill for his drug war \u2013 ICC prosecution",
+   "link": "https://www.rappler.com/philippines/duterte-pressured-police-kill-drug-war-icc-prosecution/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.825
+   "score": 0.9982
   },
   {
-   "title": "Indonesia\u2019s answer to the AI capital drain lies with its own savers",
-   "link": "https://asiatimes.com/2026/11/indonesias-answer-to-the-ai-capital-drain-lies-with-its-own-savers/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8105
-  },
-  {
-   "title": "VOTE: Daily Maverick People of the Year 2026: Cast your vote",
-   "link": "https://www.dailymaverick.co.za/article/2026-11-30-daily-maverick-people-of-the-year-2026-cast-your-vote/",
-   "outlet": "Daily Maverick",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9992
-  },
-  {
-   "title": "2027: Political campaign director shot dead in Rivers",
-   "link": "https://www.premiumtimesng.com/regional/south-south-regional/929070-2027-political-campaign-director-shot-dead-in-rivers.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9976
-  },
-  {
-   "title": "Policy, practice and culture create barriers for disabled pre-service teachers",
-   "link": "https://phys.org/news/2026-11-policy-culture-barriers-disabled-pre.html",
+   "title": "Nightingales take more than twice as long to migrate in fall despite similar flight times",
+   "link": "https://phys.org/news/2026-11-nightingales-migrate-fall-similar-flight.html",
    "outlet": "Phys.org",
    "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9964
-  },
-  {
-   "title": "Ukraine sets aside 600 million euros for war-risk insurance fund",
-   "link": "https://kyivindependent.com/ukraine-sets-aside-600-million-euros-for-war-risk-insurance-fund/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
    "score": 0.996
   },
   {
-   "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+   "title": "Moscow proposes suspending tax audits and deferring tax payments for tech giants hit by Ukrainian strikes",
+   "link": "https://meduza.io/en/news/2026/11/30/moscow-proposes-suspending-tax-audits-and-deferring-tax-payments-for-tech-giants-hit-by-ukrainian-strikes",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9956
+  },
+  {
+   "title": "CAPPA warns \u2018rig and die\u2019 slogan could fuel violence ahead of 2027 elections",
+   "link": "https://www.premiumtimesng.com/news/top-news/929107-cappa-warns-rig-and-die-slogan-could-fuel-violence-ahead-of-2027-elections.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9946
+  },
+  {
+   "title": "'Never look at the face' \u2014 killing Russian soldiers from behind a screen",
+   "link": "https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9932
+  },
+  {
+   "title": "Can Eisenkot break Israel\u2019s political deadlock?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
    "outlet": "Al Jazeera",
    "region": "Middle East",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9886
+   "score": 0.9898
   },
   {
-   "title": "After Podemos, What\u2019s Left of Ernesto Laclau?",
-   "link": "https://jacobin.com/2026/11/laclau-left-populism-podemos-syriza",
+   "title": "POLITICALLY AWEH: Ellen DeGeneres\u2019s baboons, Cyril\u2019s 300-person AI trip and Sasol\u2019s bonus bonanza",
+   "link": "https://www.dailymaverick.co.za/article/2026-11-30-ellen-degeneress-baboons-cyrils-300-person-ai-trip-and-sasols-bonus-bonanza/",
+   "outlet": "Daily Maverick",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9874
+  },
+  {
+   "title": "It\u2019s Time to Shut Down the Donroe Doctrine in Latin America",
+   "link": "https://jacobin.com/2026/11/donroe-doctrine-us-midterms",
    "outlet": "Jacobin",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9882
+   "score": 0.9872
   },
   {
-   "title": "The Witch of Hadley\u2019s Gravesite in Hadley, Massachusetts",
-   "link": "https://www.atlasobscura.com/places/the-witch-of-hadleys-gravesite",
+   "title": "The hidden price of Greenland",
+   "link": "https://asiatimes.com/2026/12/the-hidden-price-of-greenland/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9826
+  },
+  {
+   "title": "Sheinbaum responds to Spain election: Monday\u2019s ma\u00f1anera recapped",
+   "link": "https://mexiconewsdaily.com/politics/sheinbaum-spain-election-mananera-monday/",
+   "outlet": "Mexico News Daily",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9822
+  },
+  {
+   "title": "The fall of Pedro S\u00e1nchez has dealt a hammer blow to \u2018progressives\u2019",
+   "link": "https://www.spiked-online.com/2026/11/30/the-fall-of-pedro-sanchez-has-dealt-a-hammer-blow-to-progressives/",
+   "outlet": "Spiked",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9716
+  },
+  {
+   "title": "Dinosaur Provincial Park in Alberta",
+   "link": "https://www.atlasobscura.com/places/dinosaur-provincial-park",
    "outlet": "Atlas Obscura",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.984
+   "score": 0.9716
   },
   {
-   "title": "Rightward Spain",
-   "link": "https://reason.com/2026/11/30/rightward-spain/",
+   "title": "The Cessna-for-a-Six-Pack Case Has a Clear Originalist Answer",
+   "link": "https://reason.com/volokh/2026/11/30/the-cesna-for-a-six-pack-case-has-an-easy-originalist-answer/",
    "outlet": "Reason",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.978
+   "score": 0.9697
+  },
+  {
+   "title": "What Spain\u2019s political shift means for Vox and Europe\u2019s far right axis",
+   "link": "https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901",
+   "outlet": "The Conversation",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9553
+  },
+  {
+   "title": "\u2018Delimitation will give BJP a permanent majority\u2019: Yogendra Yadav",
+   "link": "https://scroll.in/video/1097437/delimitation-will-give-bjp-a-permanent-majority-yogendra-yadav?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9426
+  },
+  {
+   "title": "Uzbekistan Passes Its First Standalone Mobilization Law",
+   "link": "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/",
+   "outlet": "The Diplomat",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9422
   },
   {
    "title": "Meet The Student Eating His Way Through Every Restaurant In Chicago\u2019s Chinatown",
@@ -485,17 +565,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9761
-  },
-  {
-   "title": "Pakistan tells Netflix to block Indian content citing reciprocity",
-   "link": "https://scroll.in/latest/1097438/pakistan-tells-netflix-to-block-indian-content-citing-reciprocity?utm_source=rss&utm_medium=public",
-   "outlet": "Scroll.in",
-   "region": "South Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9755
+   "score": 0.9406
   },
   {
    "title": "The Waters That End Empires",
@@ -505,7 +575,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9719
+   "score": 0.9367
+  },
+  {
+   "title": "They show up when you call 911. Here\u2019s what they say about their own health",
+   "link": "https://calmatters.org/newsletter/emergency-medical-workers-mental-health/?utm_medium=rss&utm_campaign=feed",
+   "outlet": "CalMatters",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9367
   },
   {
    "title": "Kenya: Five-Year-Old Trapped in Nairobi Sewer Spurs Boda-Boda Riders Protest",
@@ -515,97 +595,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9659
+   "score": 0.931
   },
   {
-   "title": "California schools back off from hiring foreign teachers over visa fee uncertainty",
-   "link": "https://calmatters.org/education/2026/11/teaching-jobs-california-foreign-worker-h1b-visa-fee/?utm_medium=rss&utm_campaign=feed",
-   "outlet": "CalMatters",
-   "region": "North America",
+   "title": "Pedro S\u00e1nchez resigns as Socialist leader and gives up his seat after election defeat",
+   "link": "https://en.mercopress.com/2026/11/30/pedro-sanchez-resigns-as-socialist-leader-and-gives-up-his-seat-after-election-defeat?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "outlet": "MercoPress",
+   "region": "Latin America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9601
-  },
-  {
-   "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
-   "link": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9544
-  },
-  {
-   "title": "Run Rabbit Run puts $100,000 on the line for ultramarathon winners",
-   "link": "https://coloradosun.com/2026/11/30/run-rabbit-run-prize-purse-increased/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9398
-  },
-  {
-   "title": "New House Democrat Leticia Gutierrez\u2019s midterm victory was the \u201csurprise of the night in Texas\u201d",
-   "link": "https://feeds.texastribune.org/link/16799/17543497/leticia-gutierrez-ninth-district-redistricting-houston",
-   "outlet": "Texas Tribune",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.937
-  },
-  {
-   "title": "Add Almost Anything to Your Apple Wallet or Google Wallet",
-   "link": "https://www.wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9314
-  },
-  {
-   "title": "Violence Disrupts Albania\u2019s Independence Day Weekend as Police, Protesters Battle",
-   "link": "https://balkaninsight.com/2026/11/30/violence-disrupts-albanias-independence-day-weekend-as-police-protesters-battle/bi/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9254
-  },
-  {
-   "title": "Lear\u2019s macaw recovery may be stalling after two decades of growth in Brazil",
-   "link": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9199
-  },
-  {
-   "title": "Is the Rizal Memorial track oval worth sacrificing for a modern football stadium?",
-   "link": "https://www.rappler.com/people/human-interest/rizal-memorial-track-oval-football-stadium-renovation/",
-   "outlet": "Rappler",
-   "region": "Southeast Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9145
-  },
-  {
-   "title": "Danielle Smith Warns Party AGM Against Division",
-   "link": "https://thetyee.ca/Opinion/2026/11/30/Danielle-Smith-Warns-Party-AGM-Division/",
-   "outlet": "The Tyee",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9094
+   "score": 0.9292
   }
  ]
 }
