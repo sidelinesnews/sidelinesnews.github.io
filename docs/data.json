@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:16:02.800757+00:00",
+ "updated": "2026-12-01T08:39:33.657870+00:00",
  "meter": {
   "outlets": 41,
   "regions": 11,
@@ -8,6 +8,136 @@
  },
  "stories": [
   {
+   "title": "2027: Cross River NDC assembly candidate resigns from party",
+   "link": "https://www.premiumtimesng.com/regional/south-south-regional/929204-2027-cross-river-ndc-assembly-candidate-resigns-from-party.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9984
+  },
+  {
+   "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+   "link": "https://www.rappler.com/technology/megaspeed-records-nvidia-deals-december-1-2026/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9958
+  },
+  {
+   "title": "\u2018Times of India\u2019 says its Bangladesh correspondent writes under pseudonym for \u2018safety\u2019",
+   "link": "https://scroll.in/latest/1097449/times-of-india-says-its-bangladesh-correspondent-writes-under-pseudonym-for-safety?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9922
+  },
+  {
+   "title": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+   "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+   "outlet": "Reasons to be Cheerful",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.992
+  },
+  {
+   "title": "Russian banks want mortgage insurance to cover drone attacks. Homeowners could face higher premiums.",
+   "link": "https://meduza.io/en/news/2026/12/01/russian-banks-want-mortgage-insurance-to-cover-drone-attacks-homeowners-could-face-higher-premiums",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9904
+  },
+  {
+   "title": "General Staff: Russia has lost 1,658,374 troops in Ukraine since Feb. 24, 2022",
+   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-658-374-troops-in-ukraine-since-feb-24-2022/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9845
+  },
+  {
+   "title": "We met a Vodun priestess while reporting in Benin",
+   "link": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9843
+  },
+  {
+   "title": "Sudan: Fighting Intensifies As Sudan's Warring Parties Both Claim Control of Blue Nile Territories",
+   "link": "https://allafrica.com/stories/202612010100.html",
+   "outlet": "AllAfrica",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.984
+  },
+  {
+   "title": "India\u2019s export boom ties it ever tighter to China\u2019s supply chains",
+   "link": "https://asiatimes.com/2026/12/indias-export-boom-ties-it-ever-tighter-to-chinas-supply-chains/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9824
+  },
+  {
+   "title": "Montenegro\u2019s \u2018Foreign Hybrid Threat\u2019 Warnings Raise Questions Over Response",
+   "link": "https://balkaninsight.com/2026/12/01/montenegros-foreign-hybrid-threat-warnings-raise-questions-over-response/bi/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.979
+  },
+  {
+   "title": "An Iran-US deal is still possible",
+   "link": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9764
+  },
+  {
+   "title": "Spain\u2019s rightist coalition could be perilous for the populists",
+   "link": "https://www.spiked-online.com/2026/12/01/spains-rightist-coalition-could-be-perilous-for-the-populists/",
+   "outlet": "Spiked",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9676
+  },
+  {
+   "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
+   "link": "https://globalvoices.org/2026/12/01/a-year-after-losing-hospital-coverage-syrian-refugees-in-lebanon-still-struggle-for-care/",
+   "outlet": "Global Voices",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9618
+  },
+  {
    "title": "BOOK REVIEW: Seconds please! \u2014 Chef Nokx Majozi serves up SA in her flavour-packed cookbook",
    "link": "https://www.dailymaverick.co.za/article/2026-12-01-seconds-please-chef-nokx-majozi-serves-up-sa-in-her-flavour-packed-cookbook/",
    "outlet": "Daily Maverick",
@@ -15,17 +145,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 1.0
-  },
-  {
-   "title": "Kenya: Sifuna Challenges Ruto to Human Rights Debate, Accuses Govt of Misleading Kenyans Recruited in Ukraine",
-   "link": "https://allafrica.com/stories/202612010044.html",
-   "outlet": "AllAfrica",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9991
+   "score": 0.9616
   },
   {
    "title": "Are U.S. Marines Fighting an Illegal War in Ecuador?",
@@ -35,27 +155,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9977
-  },
-  {
-   "title": "\u2018Umpisa ng liwanag\u2019: Kin of EJK victims hopeful as Duterte trial starts",
-   "link": "https://www.rappler.com/philippines/ejk-victims-relatives-statement-start-duterte-trial-icc/",
-   "outlet": "Rappler",
-   "region": "Southeast Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9963
-  },
-  {
-   "title": "IIT Roorkee student found dead in room, second case in 20 days",
-   "link": "https://scroll.in/latest/1097446/iit-roorkee-student-found-dead-in-room-second-case-in-20-days?utm_source=rss&utm_medium=public",
-   "outlet": "Scroll.in",
-   "region": "South Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9929
+   "score": 0.9568
   },
   {
    "title": "AI health advice needs accountability, researchers say",
@@ -65,7 +165,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9884
+   "score": 0.9481
   },
   {
    "title": "Labour Department to prosecute contractors over Tuen Mun industrial blaze linked to discarded cigarette butts",
@@ -75,17 +175,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9881
-  },
-  {
-   "title": "2027: NASS panel, PLAC query INEC for introducing new result verification form",
-   "link": "https://www.premiumtimesng.com/news/top-news/929158-2027-nass-panel-plac-query-inec-for-introducing-new-result-verification-form.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9865
+   "score": 0.9477
   },
   {
    "title": "Argentina says Falklands government aircraft violated its airspace on Punta Arenas flight",
@@ -95,7 +185,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9856
+   "score": 0.9454
   },
   {
    "title": "Second Amendment Roundup II: The AR-15 is a popular choice for self-defense",
@@ -105,7 +195,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9808
+   "score": 0.9409
   },
   {
    "title": "Why a powerful storm could bring a \u2018flood on steroids\u2019 to LA\u2019s fire-scarred communities",
@@ -115,27 +205,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9691
-  },
-  {
-   "title": "First Palestinian to face death penalty under new law",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9622
-  },
-  {
-   "title": "\u2018I wasn\u2019t a faithful husband.\u2019 Belarusian opposition figure Siarhei Tsikhanouski opens up about his marriage, life in the U.S., and disappointment with Belarusians in exile.",
-   "link": "https://meduza.io/en/feature/2026/12/01/i-wasn-t-a-faithful-husband-belarusian-opposition-figure-siarhei-tsikhanouski-opens-up-about-his-marriage-life-in-the-u-s-and-disappointment-with-belarusians-in-exile",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9534
+   "score": 0.93
   },
   {
    "title": "What\u2019s wrong with the childless cat lady?",
@@ -145,7 +215,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9412
+   "score": 0.9038
   },
   {
    "title": "Save Up to 40% on WIRED\u2019s Favorite Carry-Ons and Packing Essentials",
@@ -155,17 +225,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9398
-  },
-  {
-   "title": "Founding articles for Canada-led global defense bank signed by 9 countries, including Ukraine",
-   "link": "https://kyivindependent.com/founding-articles-for-canada-led-global-defense-bank-signed-by-9-countries-including-ukraine/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9385
+   "score": 0.9025
   },
   {
    "title": "Debunking 3 winter animal myths about bears, birds and squirrels",
@@ -175,7 +235,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9374
+   "score": 0.9003
   },
   {
    "title": "No word from Lai on Cabinet reshuffle yet: DPP caucus",
@@ -185,17 +245,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9373
-  },
-  {
-   "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
-   "link": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9364
+   "score": 0.9002
   },
   {
    "title": "Burglars Crash SUV Into Lakeview\u2019s Redhot Ranch, Steal ATM",
@@ -205,7 +255,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9346
+   "score": 0.8976
   },
   {
    "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
@@ -215,7 +265,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9337
+   "score": 0.8968
   },
   {
    "title": "Quer\u00e9taro, Jalisco and Nuevo Le\u00f3n lead states with best labor market conditions",
@@ -225,7 +275,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9323
+   "score": 0.8955
   },
   {
    "title": "Trump nominates former U.S. Rep. Louie Gohmert to be East Texas\u2019 top federal prosecutor",
@@ -235,17 +285,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9255
-  },
-  {
-   "title": "Trump deepsea mining plans off Guam, Marianas ruled law violation",
-   "link": "https://asiatimes.com/2026/12/trump-deepsea-mining-plans-off-guam-marianas-ruled-law-violation/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9247
+   "score": 0.8891
   },
   {
    "title": "InFocus: How Indigenous Peoples are leading a global fire stewardship resurgence",
@@ -255,7 +295,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9177
+   "score": 0.8818
   },
   {
    "title": "Jelengrad Castle in Katoli\u010dko Seli\u0161\u0107e, Croatia",
@@ -265,7 +305,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9043
+   "score": 0.8693
   },
   {
    "title": "Exonerated, Madu Blames \u2018Wicked Conspiracy Against Me\u2019",
@@ -275,7 +315,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.899
+   "score": 0.8643
   },
   {
    "title": "Cultivating Indian Army-Navy Jointness on the Philippine Archipelago",
@@ -285,37 +325,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8922
-  },
-  {
-   "title": "The BBC\u2019s disinformation about Jason Arday",
-   "link": "https://www.spiked-online.com/2026/11/30/the-bbcs-disinformation-about-jason-arday/",
-   "outlet": "Spiked",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8887
-  },
-  {
-   "title": "Service Dog Receives \u2018Dogtorate,\u2019 for Helping Owner Through University",
-   "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8863
-  },
-  {
-   "title": "Venezuela\u2019s transition journey: A narrative on the crucial role of the judiciary",
-   "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8829
+   "score": 0.8579
   },
   {
    "title": "It\u2019s the End of the World as We Know It, and Everything\u2019s Fine",
@@ -325,7 +335,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8799
+   "score": 0.8464
   },
   {
    "title": "Colorado will bring back Deion Sanders for 5th season as Coach Prime era rolls on",
@@ -335,7 +345,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8713
+   "score": 0.8383
   },
   {
    "title": "Ottawa is considering lifting its ban on Arctic offshore oil and gas. Here\u2019s what you need to know",
@@ -345,7 +355,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8647
+   "score": 0.8321
   },
   {
    "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
@@ -355,7 +365,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.856
+   "score": 0.8241
   },
   {
    "title": "Exclusive: Pro-Palestine PAC Won\u2019t Spend in Dem Presidential Primary \u2014 If AIPAC and Crypto Play By the Rules",
@@ -365,7 +375,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8535
+   "score": 0.8216
   },
   {
    "title": "Does Behavior Emerge From Beyond the Physical World?",
@@ -375,17 +385,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8461
-  },
-  {
-   "title": "In Europe\u2019s Parliament, Far-Right Parties Collaborate to Boost Influence",
-   "link": "https://balkaninsight.com/2026/11/30/in-europes-parliament-far-right-parties-collaborate-to-boost-influence/rd/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8097
+   "score": 0.8148
   },
   {
    "title": "As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table",
@@ -395,7 +395,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8073
+   "score": 0.7784
   },
   {
    "title": "How to Vet a Nonprofit Before You Donate",
@@ -405,7 +405,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7985
+   "score": 0.7702
   },
   {
    "title": "Why this Atlantic hurricane season was utterly bonkers \u2014 in a good way",
@@ -415,7 +415,87 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7942
+   "score": 0.7662
+  },
+  {
+   "title": "2027: Author tackles Gov Nwifuru over threats, compares him to Idi Amin",
+   "link": "https://www.premiumtimesng.com/news/top-news/929202-2027-author-tackles-gov-nwifuru-over-threats-compares-him-to-idi-amin.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9926
+  },
+  {
+   "title": "For children: Stella hatches a plan to bring back families when they start leaving her coastal town",
+   "link": "https://scroll.in/article/1096762/for-children-stella-hatches-a-plan-to-bring-back-families-when-they-start-leaving-her-coastal-town?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9918
+  },
+  {
+   "title": "Trump envoy Jared Kushner says the U.S. and Ukraine are moving closer to a shared vision for postwar security",
+   "link": "https://meduza.io/en/news/2026/12/01/trump-envoy-jared-kushner-says-the-u-s-and-ukraine-are-moving-closer-to-a-shared-vision-for-postwar-security",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9885
+  },
+  {
+   "title": "Sudan: Protests Erupt in Port Sudan Over Rising Living Costs and Fuel Shortages",
+   "link": "https://allafrica.com/stories/202612010099.html",
+   "outlet": "AllAfrica",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9839
+  },
+  {
+   "title": "Preventing Femicide in Romania Shouldn\u2019t Depend on Where Women Live",
+   "link": "https://balkaninsight.com/2026/12/01/preventing-femicide-in-romania-shouldnt-depend-on-where-women-live/bi/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9789
+  },
+  {
+   "title": "US picking a needless fight with Japan over base costs",
+   "link": "https://asiatimes.com/2026/12/us-picking-a-needless-fight-with-japan-over-base-costs/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9768
+  },
+  {
+   "title": "Prosecution says defense misses point as BOC exec testifies on Cale88",
+   "link": "https://www.rappler.com/philippines/sara-duterte-trial-defense-misses-point-boc-agaton-uvero-testifies-cale88-exports/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.975
+  },
+  {
+   "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+   "link": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9737
   },
   {
    "title": "The Age of Oscar",
@@ -425,37 +505,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9973
-  },
-  {
-   "title": "Nigeria: Onyinyechi Breaks Para Powerlifting World Record in Bahrain",
-   "link": "https://allafrica.com/stories/202612010038.html",
-   "outlet": "AllAfrica",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9924
-  },
-  {
-   "title": "\u2018You Can See Everything\u2019: The manipulative, deceptive and riveting documentary that is making waves",
-   "link": "https://scroll.in/reel/1097442/you-can-see-everything-the-manipulative-deceptive-and-riveting-documentary-that-is-making-waves?utm_source=rss&utm_medium=public",
-   "outlet": "Scroll.in",
-   "region": "South Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9915
-  },
-  {
-   "title": "[Vantage Point] Figaro wants out. Are shareholders getting a fair price?",
-   "link": "https://www.rappler.com/voices/newsletters/vantage-point-figaro-coffee-group-shares-fair-price/",
-   "outlet": "Rappler",
-   "region": "Southeast Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9859
+   "score": 0.9564
   },
   {
    "title": "Machado unveils her government programme for Venezuela and says there will be elections in 2027",
@@ -465,7 +515,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9833
+   "score": 0.9433
   },
   {
    "title": "Breeding only healthy dogs can backfire\u2014how efforts to prevent disease in dachshunds can hurt in the long run",
@@ -475,27 +525,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9803
-  },
-  {
-   "title": "Russia\u2019s powerlifting \u2018Turbo Priest\u2019 is suspended from ministry after a crash that killed a 22-year-old TikTok star",
-   "link": "https://meduza.io/en/feature/2026/12/01/russia-s-powerlifting-turbo-priest-is-suspended-from-ministry-after-a-crash-that-killed-a-22-year-old-tiktok-star",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9475
-  },
-  {
-   "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
-   "link": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9465
+   "score": 0.9404
   },
   {
    "title": "National populism will redefine the West",
@@ -505,7 +535,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.938
+   "score": 0.9009
   },
   {
    "title": "A 700,000-woman trial will test AI breast cancer screening in the UK",
@@ -515,7 +545,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9374
+   "score": 0.9003
   },
   {
    "title": "Gigabyte unaware how server ended up in China",
@@ -525,7 +555,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9373
+   "score": 0.9002
+  },
+  {
+   "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
+   "link": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8993
   },
   {
    "title": "Hong Kong to roll out AI-powered security scans after surge in cyberattacks and data breaches",
@@ -535,7 +575,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9326
+   "score": 0.8958
   },
   {
    "title": "Bernie Sanders Is Setting the Agenda for the Left",
@@ -545,17 +585,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9279
-  },
-  {
-   "title": "NDLEA recovers 5 firearms, arrests 60 drug suspects in Edo",
-   "link": "https://www.premiumtimesng.com/regional/south-south-regional/929151-ndlea-recovers-5-firearms-arrests-60-drug-suspects-in-edo.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9243
+   "score": 0.8914
   },
   {
    "title": "ANALYSIS: Beyond the hype \u2014 how SA enterprises are wiring up for the AI-first era",
@@ -565,7 +595,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9241
+   "score": 0.8878
   },
   {
    "title": "Lou Malnati\u2019s Is Coming To The Magnificent Mile",
@@ -575,37 +605,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9239
-  },
-  {
-   "title": "Trump sees South Korea as a dependency, not indispensable partner",
-   "link": "https://asiatimes.com/2026/12/trump-sees-south-korea-as-a-dependency-not-indispensable-partner/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9209
-  },
-  {
-   "title": "Winter sports body approves 'neutral' Russian athletes, including service member in Russia's army",
-   "link": "https://kyivindependent.com/winter-sports-body-approves-neutral-russian-athletes-including-service-member-in-russias-army/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9186
-  },
-  {
-   "title": "Zapatistas embark on pilgrimage to Mexico City to support mothers searching for the missing",
-   "link": "https://mexiconewsdaily.com/news/zapatistas-pilgrimage-searching-mothers/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9153
+   "score": 0.8876
   }
  ]
 }
