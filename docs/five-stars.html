@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Stars · Your wanted level online</title>
+<meta name="description" content="Your wanted level online is always five stars. You just can't see it. Five missions to lose the trail.">
+<meta property="og:title" content="Five Stars"><meta property="og:description" content="Your wanted level online is always five stars. You just can't see it.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f2c94c' d='M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0d10;--panel:#14181d;--line:#262c33;--fg:#e9eef2;--mut:#8b96a1;--star:#f2c94c;--off:#2b3138;--go:#7fd1a8}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#1a2028 0%,var(--bg) 60%);color:var(--fg);
+font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 60px}
+.paused{font:700 13px ui-monospace,Consolas,monospace;letter-spacing:.35em;color:var(--mut);text-align:center;margin:0 0 18px}
+.stars{display:flex;justify-content:center;gap:10px;margin:0 0 6px}
+.stars svg{width:44px;height:44px;fill:var(--star);filter:drop-shadow(0 0 8px rgba(242,201,76,.55));transition:fill .4s,filter .4s,transform .4s}
+.level{text-align:center;font:600 14px ui-monospace,Consolas,monospace;color:var(--star);letter-spacing:.12em;margin:0 0 26px}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.2;text-align:center;margin:0 0 10px;letter-spacing:-.3px}
+.sub{text-align:center;color:var(--mut);margin:0 auto 34px;max-width:560px}
+.menu{border:1px solid var(--line);border-radius:14px;background:rgba(20,24,29,.85);overflow:hidden}
+.menu h2{font:700 12px ui-monospace,Consolas,monospace;letter-spacing:.3em;color:var(--mut);margin:0;padding:14px 20px;border-bottom:1px solid var(--line)}
+.m{border-bottom:1px solid var(--line)}
+.m:last-child{border-bottom:0}
+.m input{position:absolute;opacity:0;pointer-events:none}
+.m label{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;cursor:pointer}
+.m label:hover{background:#181d23}
+.box{flex:none;width:24px;height:24px;border:2px solid var(--mut);border-radius:6px;margin-top:2px;position:relative}
+.m input:focus-visible + label .box{outline:2px solid var(--star);outline-offset:3px}
+.m input:checked + label .box{background:var(--go);border-color:var(--go)}
+.m input:checked + label .box::after{content:"";position:absolute;left:6px;top:1px;width:7px;height:13px;border:solid var(--bg);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.t{flex:1}
+.name{font-weight:700;font-size:18px}
+.name small{font:600 11px ui-monospace,Consolas,monospace;letter-spacing:.15em;color:var(--star);margin-right:8px}
+.m input:checked + label .name{color:var(--mut);text-decoration:line-through}
+.trail,.fix{margin:6px 0 0;font-size:15.5px}
+.trail b{color:#f08c7a}.fix b{color:var(--go)}
+.fix ul{margin:6px 0 0;padding-left:18px}.fix li{margin:3px 0}
+.win{display:none;text-align:center;border:1px solid var(--go);border-radius:14px;padding:26px 20px;margin:28px 0 0;background:rgba(127,209,168,.06)}
+.win p{margin:6px 0}
+.win .big{font:700 22px ui-monospace,Consolas,monospace;color:var(--go);letter-spacing:.06em}
+.note{color:var(--mut);font-size:14px;text-align:center;margin:26px 0 0}
+footer{color:var(--mut);font-size:13px;text-align:center;margin-top:34px;line-height:1.7}
+footer b{color:var(--fg)}
+
+/* Stars go dark as missions are cleared. No scripts: pure CSS. */
+body:has(#s1:checked) .stars svg:nth-child(5),
+body:has(#s2:checked) .stars svg:nth-child(4),
+body:has(#s3:checked) .stars svg:nth-child(3),
+body:has(#s4:checked) .stars svg:nth-child(2),
+body:has(#s5:checked) .stars svg:nth-child(1){fill:var(--off);filter:none;transform:scale(.9)}
+</style></head><body>
+<div class="wrap">
+<p class="paused">❚❚ GAME PAUSED</p>
+<div class="stars" aria-label="Five stars">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5 2 7.5L12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+</div>
+<p class="level">WANTED LEVEL</p>
+
+<h1>Your wanted level online is always five stars.<br>You just can't see it.</h1>
+<p class="sub">In the game, the cops find you by your trail: your car, your clothes, where you were last seen. Online it's the same. Five trails, five stars. Clear a mission, lose a star.</p>
+
+<div class="menu">
+<h2>MISSIONS</h2>
+
+<div class="m"><input type="checkbox" id="s1"><label for="s1"><span class="box"></span><span class="t">
+<span class="name"><small>STAR 1</small>Your location</span>
+<p class="trail"><b>The trail:</b> your phone tells apps where you are, and your photos can carry the exact spot they were taken.</p>
+<div class="fix"><b>Lose the star:</b><ul>
+<li>In your phone's privacy or location settings, set apps that don't need it to <i>Never</i> or <i>While using</i>.</li>
+<li>In your camera settings, turn off saving location in photos.</li>
+<li>Don't post where you are while you're still there. Post it after you've left.</li></ul></div>
+</span></label></div>
+
+<div class="m"><input type="checkbox" id="s2"><label for="s2"><span class="box"></span><span class="t">
+<span class="name"><small>STAR 2</small>Your username</span>
+<p class="trail"><b>The trail:</b> the same name everywhere links your gaming, school and social accounts into one profile.</p>
+<div class="fix"><b>Lose the star:</b><ul>
+<li>Use a different name in different places.</li>
+<li>Keep your gamer tag separate from your real name.</li>
+<li>Search your own username. Whatever comes up, a stranger can find too.</li></ul></div>
+</span></label></div>
+
+<div class="m"><input type="checkbox" id="s3"><label for="s3"><span class="box"></span><span class="t">
+<span class="name"><small>STAR 3</small>Your face</span>
+<p class="trail"><b>The trail:</b> face search tools can match a photo of you to every other public photo of you.</p>
+<div class="fix"><b>Lose the star:</b><ul>
+<li>Set accounts with photos of you to private.</li>
+<li>Think twice before posting your face publicly. Your avatar doesn't have to be you.</li></ul></div>
+</span></label></div>
+
+<div class="m"><input type="checkbox" id="s4"><label for="s4"><span class="box"></span><span class="t">
+<span class="name"><small>STAR 4</small>Your logins</span>
+<p class="trail"><b>The trail:</b> one password everywhere, or "Log in with Google" everywhere, ties it all together. One leak opens every door.</p>
+<div class="fix"><b>Lose the star:</b><ul>
+<li>Get a password manager. Free ones exist, like Bitwarden or Proton Pass.</li>
+<li>Use a different password for every site. Let the manager remember them.</li>
+<li>Turn on two-step login, starting with your email and your gaming accounts.</li></ul></div>
+</span></label></div>
+
+<div class="m"><input type="checkbox" id="s5"><label for="s5"><span class="box"></span><span class="t">
+<span class="name"><small>STAR 5</small>Your friends</span>
+<p class="trail"><b>The trail:</b> even if you're careful, your friends can post, tag and share you.</p>
+<div class="fix"><b>Lose the star:</b><ul>
+<li>Turn on "review tags before they appear" in your social apps.</li>
+<li>Make a deal with your crew: ask before posting each other.</li></ul></div>
+</span></label></div>
+</div>
+
+<div class="win">
+<p class="big">WANTED LEVEL: ZERO</p>
+<p>They lost the trail.</p>
+<p>Teach a friend. Every player who goes dark makes the whole crew harder to track.</p>
+</div>
+<style>body:has(#s1:checked):has(#s2:checked):has(#s3:checked):has(#s4:checked):has(#s5:checked) .win{display:block}</style>
+
+<p class="note">Tick the missions you've done. Nothing you tick leaves your screen. Refresh the page and it forgets.</p>
+
+<footer>
+<b>This page practises what it preaches.</b><br>
+No tracking. No ads. No accounts. No cookies. No scripts.<br>
+It doesn't scan you. It just shows you the map.
+</footer>
+</div>
+</body></html>
