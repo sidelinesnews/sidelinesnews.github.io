@@ -76,7 +76,7 @@
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
   "items": 49,
-  "undated_or_future": 49,
+  "undated_or_future": 0,
   "error": null,
   "baseline": false
  },
@@ -524,10 +524,10 @@
  {
   "name": "CBC",
   "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 100,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": null,
   "baseline": true
  },
  {
