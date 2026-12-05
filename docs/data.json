@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:30:11.621355+00:00",
+ "updated": "2026-12-05T07:46:44.398839+00:00",
  "meter": {
   "outlets": 41,
   "regions": 11,
@@ -8,384 +8,194 @@
  },
  "stories": [
   {
-   "title": "\u2018You\u2019ve turned around Zamfara\u2019s fortunes\u2019 \u2013 Senate President, Akpabio tells Gov Lawal",
-   "link": "https://www.premiumtimesng.com/promoted/930231-youve-turned-around-zamfaras-fortunes-senate-president-akpabio-tells-gov-lawal.html",
+   "title": "Over 30 feared killed, 1,000 houses burnt in Plateau attacks",
+   "link": "https://www.premiumtimesng.com/regional/north-central/930251-over-30-feared-killed-1000-houses-burnt-in-plateau-attacks.html",
    "outlet": "Premium Times",
    "region": "Africa",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.999
+   "score": 0.995
   },
   {
-   "title": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence",
-   "link": "https://coloradosun.com/2026/12/04/denver-da-ai-chatbot-gun-violence-prevention/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
+   "title": "DIGITAL DIVIDES: Geordin Hill-Lewis holds the key to South Africa\u2019s data centre future",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-05-geordin-hill-lewis-holds-the-key-to-south-africas-data-centre-future/",
+   "outlet": "Daily Maverick",
+   "region": "Africa",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.999
+   "score": 0.9943
   },
   {
-   "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
-   "link": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
-   "outlet": "Phys.org",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9979
-  },
-  {
-   "title": "Manitoba government to take control of Southern First Nations Network of Care",
-   "link": "https://www.aptnnews.ca/national-news/manitoba-government-to-take-control-of-southern-first-nations-network-of-care/",
-   "outlet": "APTN News",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9963
-  },
-  {
-   "title": "Man shot during ICE immigration enforcement activity in San Antonio, mayor says",
-   "link": "https://feeds.texastribune.org/link/16799/17556615/san-antonio-ice-immigration-shooting",
-   "outlet": "Texas Tribune",
-   "region": "North America",
+   "title": "General Staff: Russia has lost 1,667,824 troops in Ukraine since Feb. 24, 2022",
+   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-667-824-troops-in-ukraine-since-feb-24-2022/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
    "score": 0.9939
   },
   {
-   "title": "New Jersey Town Wants To Seize Couple's Home To Make Parking for Vacant Buildings",
-   "link": "https://reason.com/2026/12/04/new-jersey-town-wants-to-seize-couples-home-to-make-parking-for-vacant-buildings/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9928
-  },
-  {
-   "title": "Anti-Billionaire Rhetoric Isn\u2019t Enough",
-   "link": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy",
-   "outlet": "Jacobin",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9919
-  },
-  {
-   "title": "How Gukesh Dommaraju is inspiring India\u2019s next \u2018chess superheroes\u2019",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9919
-  },
-  {
-   "title": "Beachgoers spring into action, save tourist from crocodile attack in Cozumel",
-   "link": "https://mexiconewsdaily.com/news/beachgoers-spring-into-action-save-tourist-crocodile-attack-icozumel/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9917
-  },
-  {
-   "title": "Soul Prime Chicago Will Reopen As Cafe LaRoyce To Honor Late Owner \u2018Chef Royce\u2019",
-   "link": "https://blockclubchicago.org/2026/12/04/soul-prime-chicago-will-reopen-as-cafe-laroyce-to-honor-late-owner-chef-royce/",
-   "outlet": "Block Club Chicago",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9865
-  },
-  {
-   "title": "Zelensky announces New Year pay raise for soldiers \u2014 if government can secure over $2 billion",
-   "link": "https://kyivindependent.com/zelensky-announces-new-year-pay-raise-for-soldiers-if-government-can-secure-over-2-billion/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9861
-  },
-  {
-   "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
-   "link": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9815
-  },
-  {
-   "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
-   "link": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9797
-  },
-  {
-   "title": "It\u2019s Time to Listen to Harm Reduction Workers",
-   "link": "https://thetyee.ca/Opinion/2026/12/04/Its-Time-Listen-Harm-Reduction-Workers/",
-   "outlet": "The Tyee",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9754
-  },
-  {
-   "title": "A new book asks: Who qualifies as an \u2018Asian\u2019?",
-   "link": "https://asiatimes.com/2026/12/who-qualifies-as-an-asian/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9753
-  },
-  {
-   "title": "Vladimir Sorokin, Russia\u2019s leading postmodern novelist, seems lost in the 2020s \u2014 and his new book shows it",
-   "link": "https://meduza.io/en/feature/2026/12/04/vladimir-sorokin-russia-s-leading-postmodern-novelist-seems-lost-in-the-2020s-and-his-new-book-shows-it",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.974
-  },
-  {
-   "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
-   "link": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9708
-  },
-  {
-   "title": "California ofrece un nuevo nivel educativo para sus alumnos m\u00e1s peque\u00f1os \u00bfQui\u00e9n lo imparte?",
-   "link": "https://calmatters.org/calmatters-en-espanol/2026/12/california-nuevo-nivel-educativo/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-   "outlet": "CalMatters",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.962
-  },
-  {
-   "title": "TAC Right Now: Vance Soft-Launches 2028 Campaign",
-   "link": "https://www.theamericanconservative.com/tac-right-now-vance-soft-launches-2028-campaign/",
-   "outlet": "The American Conservative",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9557
-  },
-  {
-   "title": "LOCAL ELECTIONS 2026: EFF withdraws from Tshwane coalition, blaming ANC\u2019s attempt to \u2018control the city\u2019",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-04-eff-withdraws-from-tshwane-coalition-blaming-ancs-attempt-to-control-the-city/",
-   "outlet": "Daily Maverick",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9502
-  },
-  {
-   "title": "Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge",
-   "link": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9393
-  },
-  {
-   "title": "DDS killings share same patterns with drug war \u2013 ICC expert witness",
-   "link": "https://www.rappler.com/philippines/dds-killings-same-patterns-drug-war-icc-witness-philip-alston/",
-   "outlet": "Rappler",
-   "region": "Southeast Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9392
-  },
-  {
-   "title": "Liberia: 56,000 Liberians Living With HIV - Over 22,000 Undiagnosed or Off Treatment",
-   "link": "https://allafrica.com/stories/202612040484.html",
-   "outlet": "AllAfrica",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9304
-  },
-  {
-   "title": "Podcast Transcript December 4th, 2026\u2014 A $40 HIV shot, sloth rope bridges and a ceiling fan trick for winter",
-   "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-4th-2026-a-40-hiv-shot-sloth-rope-bridges-and-a-ceiling-fan-trick-for-winter/",
-   "outlet": "The Optimist Daily",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9291
-  },
-  {
-   "title": "Only fools would junk the presumption of innocence",
-   "link": "https://www.spiked-online.com/2026/12/04/only-fools-would-junk-the-presumption-of-innocence/",
-   "outlet": "Spiked",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9287
-  },
-  {
-   "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-   "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9235
-  },
-  {
-   "title": "The Yuan\u2019s Borrowing Boom Alone Won\u2019t Make It a Global Currency",
-   "link": "https://thediplomat.com/2026/12/the-yuans-borrowing-boom-alone-wont-make-it-a-global-currency/",
-   "outlet": "The Diplomat",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9175
-  },
-  {
-   "title": "\u2018They Should Be Dead\u2019: How Snow Insects Survive Freezing Temps",
-   "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-   "outlet": "Quanta Magazine",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9155
-  },
-  {
-   "title": "In Saskatchewan, First Nation communities are helping one another bring bison home",
-   "link": "https://thenarwhal.ca/saskatchewan-bison-return-prairies/?utm_source=rss",
-   "outlet": "The Narwhal",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9126
-  },
-  {
-   "title": "Mercosur summit opens in Montevideo with Lula and Milei at the same table",
-   "link": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "outlet": "MercoPress",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9084
-  },
-  {
-   "title": "Green energy push is crowding Maharashtra\u2019s Western Ghats with pumped storage projects",
-   "link": "https://scroll.in/article/1097309/green-energy-push-is-crowding-maharashtras-western-ghats-with-pumped-storage-projects?utm_source=rss&utm_medium=public",
+   "title": "Bangladesh unrest caused by \u2018internal developments\u2019, says India",
+   "link": "https://scroll.in/latest/1097548/bangladesh-unrest-caused-by-internal-developments-says-india?utm_source=rss&utm_medium=public",
    "outlet": "Scroll.in",
    "region": "South Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9018
+   "score": 0.992
   },
   {
-   "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
-   "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
-   "outlet": "The Intercept",
+   "title": "What Leon\u2019s recovery teaches us about caring for animals in life and death",
+   "link": "https://www.rappler.com/people/human-interest/caring-dogs-animals-life-death/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9903
+  },
+  {
+   "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+   "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9903
+  },
+  {
+   "title": "Nepal pleads with wary China to reopen a Himalayan passageway",
+   "link": "https://asiatimes.com/2026/12/nepal-pleads-with-wary-china-to-reopen-a-himalayan-passageway/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9846
+  },
+  {
+   "title": "Is Iran Diplomacy as Dead as It Looks?",
+   "link": "https://www.theamericanconservative.com/is-iran-diplomacy-as-dead-as-it-looks/",
+   "outlet": "The American Conservative",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8945
+   "score": 0.9671
   },
   {
-   "title": "If Character.AI is sold, who protects the private chats of its global users?",
-   "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "outlet": "Rest of World",
+   "title": "Online sexual activities' positive effects are often overlooked, survey suggests",
+   "link": "https://phys.org/news/2026-12-online-sexual-positive-effects-overlooked.html",
+   "outlet": "Phys.org",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8709
+   "score": 0.9622
   },
   {
-   "title": "A 30-Foot Wall of Trash Looms in the Mojave Desert. Why Won\u2019t Anyone Clean It Up?",
-   "link": "https://www.propublica.org/article/illegal-dumping-adobe-mountain-three-sisters-california-enforcement",
-   "outlet": "ProPublica",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8609
-  },
-  {
-   "title": "Line 5 Pipeline Permit Challenges Continue Across the Great Lakes",
-   "link": "https://insideclimatenews.org/news/04122026/line-5-pipeline-permit-challenges/",
-   "outlet": "Inside Climate News",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8609
-  },
-  {
-   "title": "What\u2019s behind \u2018carspreading,\u2019 the boom in bigger vehicles?",
-   "link": "https://grist.org/culture/carspreading-suvs-fuel-economy-regulations/",
-   "outlet": "Grist",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8585
-  },
-  {
-   "title": "The Spark: Dreaming Up Communal New Year\u2019s Resolutions",
-   "link": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
-   "outlet": "Reasons to be Cheerful",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8417
-  },
-  {
-   "title": "China moves US scholar to criminal detention: family",
-   "link": "https://hongkongfp.com/2026/12/04/china-moves-us-scholar-to-criminal-detention-family/",
+   "title": "China warns against tech \u2018iron curtain\u2019 of export controls",
+   "link": "https://hongkongfp.com/2026/12/05/china-warns-against-tech-iron-curtain-of-export-controls/",
    "outlet": "Hong Kong Free Press",
    "region": "East Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8401
+   "score": 0.9612
+  },
+  {
+   "title": "Chiefs organization says Manitoba\u2019s takeover of largest child welfare service heading to court",
+   "link": "https://www.aptnnews.ca/national-news/chiefs-organization-says-manitobas-takeover-of-largest-child-welfare-service-heading-to-court/",
+   "outlet": "APTN News",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9463
+  },
+  {
+   "title": "Democrat who won North Texas House seat declared ineligible by secretary of state",
+   "link": "https://feeds.texastribune.org/link/16799/17557238/texas-house-district-93-ericka-lomick-felony-ineligible-secretary-of-state",
+   "outlet": "Texas Tribune",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9261
+  },
+  {
+   "title": "Chicago Public Schools Lays Off 283 People To Close Midyear Budget Gap",
+   "link": "https://blockclubchicago.org/2026/12/04/chicago-public-schools-lays-off-283-people-to-close-midyear-budget-gap/",
+   "outlet": "Block Club Chicago",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9207
+  },
+  {
+   "title": "Why \u2018The Nutcracker\u2019 Is a Life Force for Dance in BC",
+   "link": "https://thetyee.ca/Culture/2026/12/04/Why-The-Nutcracker-Is-Life-Force-for-Dance-in-BC/",
+   "outlet": "The Tyee",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.915
+  },
+  {
+   "title": "Ralph Siegel, the German composer who wrote \u201cMoskau,\u201d died at 81",
+   "link": "https://meduza.io/en/news/2026/12/05/ralph-siegel-the-german-composer-who-wrote-moskau-died-at-81",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9141
+  },
+  {
+   "title": "Negotiations Over Illinois Data Center Regulations Stall",
+   "link": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+   "outlet": "Inside Climate News",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9109
+  },
+  {
+   "title": "World Soil Day: Sustainability for the soil that sustains us",
+   "link": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9108
+  },
+  {
+   "title": "In defense of the leather jacket",
+   "link": "https://unherd.com/2026/12/in-defence-of-the-leather-jacket/?edition=us",
+   "outlet": "UnHerd",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9104
+  },
+  {
+   "title": "Nigeria: Oluremi Tinubu Empowers 27,250 Persons With Disabilities With N5.45bn Grants",
+   "link": "https://allafrica.com/stories/202612050002.html",
+   "outlet": "AllAfrica",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9103
   },
   {
    "title": "Rules to curb spy-linked detectives",
@@ -395,17 +205,297 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8096
+   "score": 0.9096
   },
   {
-   "title": "Spare me the pedo pity party",
-   "link": "https://unherd.com/2026/12/spare-me-the-huw-edwards-pity-party/?edition=us",
-   "outlet": "UnHerd",
+   "title": "Republican state senator to resign from Colorado legislature",
+   "link": "https://coloradosun.com/2026/12/04/larry-liston-colorado-senate-resignation/",
+   "outlet": "The Colorado Sun",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9092
+  },
+  {
+   "title": "Mercosur presidents back Argentina over oil activity in the Falklands",
+   "link": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "outlet": "MercoPress",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.904
+  },
+  {
+   "title": "Upstart all-digital banks Nu and Plata push Mexico\u2019s credit card count to a record 59 million",
+   "link": "https://mexiconewsdaily.com/business/upstart-all-digital-banks-nu-plata-push-mexicos-credit-card-count-record-59-million/",
+   "outlet": "Mexico News Daily",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9001
+  },
+  {
+   "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+   "link": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+   "outlet": "ProPublica",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8928
+  },
+  {
+   "title": "New Jersey Town Wants To Seize Couple's Home To Make Parking for Vacant Buildings",
+   "link": "https://reason.com/2026/12/04/new-jersey-town-wants-to-seize-couples-home-to-make-parking-for-vacant-buildings/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8877
+  },
+  {
+   "title": "Anti-Billionaire Rhetoric Isn\u2019t Enough",
+   "link": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy",
+   "outlet": "Jacobin",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8869
+  },
+  {
+   "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+   "link": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
+   "outlet": "Atlas Obscura",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8782
+  },
+  {
+   "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
+   "link": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
+   "outlet": "Global Voices",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8692
+  },
+  {
+   "title": "California ofrece un nuevo nivel educativo para sus alumnos m\u00e1s peque\u00f1os \u00bfQui\u00e9n lo imparte?",
+   "link": "https://calmatters.org/calmatters-en-espanol/2026/12/california-nuevo-nivel-educativo/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+   "outlet": "CalMatters",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8619
+  },
+  {
+   "title": "JAI Ho: A Strategic Triad Is Finally Coming Together in the Indo-Pacific",
+   "link": "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/",
+   "outlet": "The Diplomat",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.854
+  },
+  {
+   "title": "Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge",
+   "link": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
+   "outlet": "Balkan Insight",
    "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7721
+   "score": 0.8429
+  },
+  {
+   "title": "Podcast Transcript December 4th, 2026\u2014 A $40 HIV shot, sloth rope bridges and a ceiling fan trick for winter",
+   "link": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-4th-2026-a-40-hiv-shot-sloth-rope-bridges-and-a-ceiling-fan-trick-for-winter/",
+   "outlet": "The Optimist Daily",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8344
+  },
+  {
+   "title": "Only fools would junk the presumption of innocence",
+   "link": "https://www.spiked-online.com/2026/12/04/only-fools-would-junk-the-presumption-of-innocence/",
+   "outlet": "Spiked",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8341
+  },
+  {
+   "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
+   "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8297
+  },
+  {
+   "title": "\u2018They Should Be Dead\u2019: How Snow Insects Survive Freezing Temps",
+   "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+   "outlet": "Quanta Magazine",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.823
+  },
+  {
+   "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+   "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
+   "outlet": "The Intercept",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8054
+  },
+  {
+   "title": "Everything the Ford government is doing to power Ontario \u2014 and AI data centres",
+   "link": "https://thenarwhal.ca/ontario-electricity-demand-nuclear-energy-expansion/?utm_source=rss",
+   "outlet": "The Narwhal",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8028
+  },
+  {
+   "title": "If Character.AI is sold, who protects the private chats of its global users?",
+   "link": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "outlet": "Rest of World",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7857
+  },
+  {
+   "title": "What\u2019s behind \u2018carspreading,\u2019 the boom in bigger vehicles?",
+   "link": "https://grist.org/culture/carspreading-suvs-fuel-economy-regulations/",
+   "outlet": "Grist",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7753
+  },
+  {
+   "title": "The Spark: Dreaming Up Communal New Year\u2019s Resolutions",
+   "link": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+   "outlet": "Reasons to be Cheerful",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7612
+  },
+  {
+   "title": "The peril of affordability politics",
+   "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9815
+  },
+  {
+   "title": "PT Health Watch: What you should know about vitamin supplements before taking them",
+   "link": "https://www.premiumtimesng.com/health/health-interviews/930246-pt-health-watch-what-you-should-know-about-vitamin-supplements-before-taking-them.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9799
+  },
+  {
+   "title": "Why the Nazis banned a now-obscure 19th-century opera set in Goa",
+   "link": "https://scroll.in/article/1097458/why-the-nazis-banned-a-now-obscure-19th-century-opera-set-in-goa?utm_source=rss&utm_medium=public",
+   "outlet": "Scroll.in",
+   "region": "South Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9781
+  },
+  {
+   "title": "[Rear View] Sara\u2019s strategy: I will not lie, but I will also forget",
+   "link": "https://www.rappler.com/voices/thought-leaders/rear-view-sara-duterte-testimony-impeachment-trial-denials-selective-memory/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9781
+  },
+  {
+   "title": "2.4km below the surface, UCT scientist investigates an underwater mountain in the high seas",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-05-24km-below-the-surface-uct-scientist-investigates-an-underwater-mountain-in-the-high-seas/",
+   "outlet": "Daily Maverick",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9721
+  },
+  {
+   "title": "One China-placating line in Bali could cost Indonesia its sea",
+   "link": "https://asiatimes.com/2026/12/one-china-placating-line-in-bali-could-cost-indonesia-its-sea/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9693
+  },
+  {
+   "title": "Why This Veteran BBC Journalist Opposes Burnham\u2019s Save-the-Beeb Scheme",
+   "link": "https://www.theamericanconservative.com/why-this-veteran-bbc-journalist-opposes-burnhams-save-the-beeb-scheme/",
+   "outlet": "The American Conservative",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9667
+  },
+  {
+   "title": "Cyborg insects selected for earthquake rescue field trials",
+   "link": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+   "outlet": "Phys.org",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9467
+  },
+  {
+   "title": "From Hong Kong to Africa: humble bag carries history of migration",
+   "link": "https://hongkongfp.com/2026/12/05/from-hong-kong-to-africa-humble-bag-carries-history-of-migration/",
+   "outlet": "Hong Kong Free Press",
+   "region": "East Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9372
   },
   {
    "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
@@ -415,197 +505,107 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7667
+   "score": 0.6985
   },
   {
-   "title": "\u00bfD\u00f3nde est\u00e1n los cruces peatonales peligrosos en Colorado? Ay\u00fadanos a investigarlos.",
-   "link": "https://coloradosun.com/2026/12/04/encuesta-cruces-peatonales-peligrosos-colorado/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9984
-  },
-  {
-   "title": "Higher chaperone levels help more proteins fold correctly in living cells",
-   "link": "https://phys.org/news/2026-12-higher-chaperone-proteins-cells.html",
-   "outlet": "Phys.org",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9979
-  },
-  {
-   "title": "Cornyn, Cruz and Abbott join with Democrats Hinojosa and Talarico to press feds for Texas border money",
-   "link": "https://feeds.texastribune.org/link/16799/17556616/texas-border-reimbursement-cornyn-cruz-abbott-hinojosa-talarico-letter",
-   "outlet": "Texas Tribune",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9878
-  },
-  {
-   "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9876
-  },
-  {
-   "title": "Oregon Mom Sues for Right To Use Homeschool Funds for Christian Curriculum",
-   "link": "https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.986
-  },
-  {
-   "title": "We were assaulted, threatened for challenging Lagos council chairman \u2013 Councillors",
-   "link": "https://www.premiumtimesng.com/news/more-news/930228-we-were-assaulted-threatened-for-challenging-lagos-council-chairman-councillors.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9852
-  },
-  {
-   "title": "Undocumented Illinois Students Scramble To Pay For College After Sudden Loss Of Aid",
-   "link": "https://blockclubchicago.org/2026/12/04/undocumented-illinois-students-scramble-to-pay-for-college-after-sudden-loss-of-aid/",
+   "title": "Taco Lulu Pulling Its New Video Gambling Machines After Burglary: \u2018A Short-Lived Experiment\u2019",
+   "link": "https://blockclubchicago.org/2026/12/04/taco-lulu-pulling-its-new-video-gambling-machines-after-burglary-a-short-lived-experiment/",
    "outlet": "Block Club Chicago",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9852
+   "score": 0.9138
   },
   {
-   "title": "Sheinbaum acknowledges that Russia is using deception to recruit Mexicans to fight against Ukraine",
-   "link": "https://mexiconewsdaily.com/news/sheinbaum-confirms-russia-using-deception-recruit-mexicans-fight-ukraine/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9811
-  },
-  {
-   "title": "Canada, N.L. responsible for system that led to Innu kids\u2019 deaths in care: Inquiry",
-   "link": "https://www.aptnnews.ca/national-news/canada-n-l-responsible-for-system-that-led-to-innu-kids-deaths-in-care-inquiry/",
-   "outlet": "APTN News",
+   "title": "The Disastrous Success of Alexander the Great",
+   "link": "https://thetyee.ca/Culture/2026/12/04/Disastrous-Success-of-Alexander-the-Great/",
+   "outlet": "The Tyee",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.98
+   "score": 0.9132
   },
   {
-   "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
-   "link": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
-   "outlet": "Mongabay",
-   "region": "Global",
+   "title": "The Left\u2019s long march to oblivion",
+   "link": "https://unherd.com/2026/12/the-lefts-long-march-to-oblivion/?edition=us",
+   "outlet": "UnHerd",
+   "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.972
+   "score": 0.91
   },
   {
-   "title": "Moscow adds Natalia Arno, head of the U.S.-based Free Russia Foundation, to its \u2018foreign agents\u2019 registry",
-   "link": "https://meduza.io/en/news/2026/12/04/moscow-adds-natalia-arno-head-of-the-u-s-based-free-russia-foundation-to-its-foreign-agents-registry",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
+   "title": "Premier turns down KMT\u2019s NT$20,000 payout bill",
+   "link": "https://www.taipeitimes.com/News/front/archives/2026/12/05/2003868908",
+   "outlet": "Taipei Times",
+   "region": "East Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9686
+   "score": 0.9096
   },
   {
-   "title": "\u200bJuicing Patriot, THAAD output still leaves big US air defense gaps",
-   "link": "https://asiatimes.com/2026/12/juicing-patriot-thaad-output-still-leaves-big-us-air-defense-gaps/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9665
-  },
-  {
-   "title": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
-   "link": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+   "title": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+   "link": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
    "outlet": "Kyiv Independent",
    "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9647
+   "score": 0.9057
   },
   {
-   "title": "Por qu\u00e9 a California le tom\u00f3 10 a\u00f1os y 92 millones de d\u00f3lares crear un sitio web que muestra el financiamiento de campa\u00f1as",
-   "link": "https://calmatters.org/calmatters-en-espanol/2026/12/website-california-financiamiento-de-campanas/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-   "outlet": "CalMatters",
+   "title": "APTN Nouvelles nationales \u2013 4 d\u00e9cember 2026",
+   "link": "https://www.aptnnews.ca/featured/aptn-nouvelles-nationales-4-december-2026/",
+   "outlet": "APTN News",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9608
+   "score": 0.9055
   },
   {
-   "title": "The Left Can Lead the Foreign Policy Debate. Here\u2019s How.",
-   "link": "https://jacobin.com/2026/12/us-imperialism-foreign-policy-un",
-   "outlet": "Jacobin",
+   "title": "Houston ISD board to consider Superintendent Mike Miles\u2019 resignation",
+   "link": "https://feeds.texastribune.org/link/16799/17557162/houston-superintendent-mike-miles-takeover-resigns",
+   "outlet": "Texas Tribune",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9459
+   "score": 0.9042
   },
   {
-   "title": "SELLING SECRETS: Gqeberha cop in the dock for alleged ties to perlemoen \u2018kingpin'",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-04-gqeberha-cop-in-the-dock-for-alleged-ties-to-perlemoen-kingpin/",
-   "outlet": "Daily Maverick",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9411
-  },
-  {
-   "title": "Tantiusques in Sturbridge, Massachusetts",
-   "link": "https://www.atlasobscura.com/places/tantiusques",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.935
-  },
-  {
-   "title": "Liberia: Expelled District#10 Lawmaker Blocked From Re-Entering Capitol Building",
-   "link": "https://allafrica.com/stories/202612040483.html",
+   "title": "West Africa: Mastercard Appoints New Head for West Africa",
+   "link": "https://allafrica.com/stories/202612040607.html",
    "outlet": "AllAfrica",
    "region": "Africa",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9304
+   "score": 0.9033
   },
   {
-   "title": "J\u2019Accuse\u2026!",
-   "link": "https://www.spiked-online.com/2026/12/04/jaccuse/",
-   "outlet": "Spiked",
-   "region": "Europe",
+   "title": "Milei breaks the gavel as he takes over Mercosur presidency: \"I loved it!\"",
+   "link": "https://en.mercopress.com/2026/12/04/milei-breaks-the-gavel-as-he-takes-over-mercosur-presidency-i-loved-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "outlet": "MercoPress",
+   "region": "Latin America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9268
+   "score": 0.9028
+  },
+  {
+   "title": "Prosecutors in Denver, across US want safeguards to stop AI chatbots from encouraging gun violence",
+   "link": "https://coloradosun.com/2026/12/04/denver-da-ai-chatbot-gun-violence-prevention/",
+   "outlet": "The Colorado Sun",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8929
   }
  ]
 }
