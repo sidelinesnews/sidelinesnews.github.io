@@ -22,7 +22,7 @@
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
   "items": 51,
-  "undated_or_future": 0,
+  "undated_or_future": 2,
   "error": null,
   "baseline": false
  },
@@ -38,10 +38,10 @@
  {
   "name": "AllAfrica",
   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
-  "ok": true,
-  "items": 33,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>",
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 23,
+  "items": 25,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
