@@ -11,10 +11,10 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 5",
+  "error": null,
   "baseline": false
  },
  {
@@ -22,7 +22,7 @@
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
   "items": 51,
-  "undated_or_future": 4,
+  "undated_or_future": 0,
   "error": null,
   "baseline": false
  },
@@ -362,10 +362,10 @@
  {
   "name": "The Narwhal",
   "url": "https://thenarwhal.ca/feed/",
-  "ok": true,
-  "items": 11,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: mismatched tag: line 93, column 2",
   "baseline": false
  },
  {
@@ -373,7 +373,7 @@
   "url": "https://thetyee.ca/rss2.xml",
   "ok": true,
   "items": 21,
-  "undated_or_future": 0,
+  "undated_or_future": 1,
   "error": null,
   "baseline": false
  },
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 36,
+  "items": 33,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -524,17 +524,17 @@
  {
   "name": "CBC",
   "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 100,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": null,
   "baseline": true
  },
  {
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 11,
+  "items": 10,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
