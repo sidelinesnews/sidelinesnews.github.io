@@ -21,8 +21,8 @@
   "name": "Daily Maverick",
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
-  "items": 52,
-  "undated_or_future": 4,
+  "items": 53,
+  "undated_or_future": 0,
   "error": null,
   "baseline": false
  },
@@ -75,7 +75,7 @@
   "name": "Taipei Times",
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
-  "items": 46,
+  "items": 47,
   "undated_or_future": 0,
   "error": null,
   "baseline": false
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 32,
+  "items": 29,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -534,7 +534,7 @@
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 18,
+  "items": 16,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
