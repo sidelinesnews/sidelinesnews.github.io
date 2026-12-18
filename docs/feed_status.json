@@ -11,17 +11,17 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": true,
-  "items": 20,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: not well-formed (invalid token): line 1, column 1",
   "baseline": false
  },
  {
   "name": "Daily Maverick",
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
-  "items": 48,
+  "items": 50,
   "undated_or_future": 0,
   "error": null,
   "baseline": false
@@ -75,8 +75,8 @@
   "name": "Taipei Times",
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
-  "items": 52,
-  "undated_or_future": 0,
+  "items": 51,
+  "undated_or_future": 51,
   "error": null,
   "baseline": false
  },
@@ -209,19 +209,19 @@
  {
   "name": "Hakai Magazine",
   "url": "https://hakaimagazine.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: mismatched tag: line 93, column 2",
+  "error": null,
   "baseline": false
  },
  {
   "name": "Phys.org",
   "url": "https://phys.org/rss-feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 30,
   "undated_or_future": 0,
-  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+  "error": null,
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 22,
+  "items": 21,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
