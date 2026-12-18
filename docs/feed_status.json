@@ -11,17 +11,17 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 1",
+  "error": null,
   "baseline": false
  },
  {
   "name": "Daily Maverick",
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
-  "items": 50,
+  "items": 48,
   "undated_or_future": 0,
   "error": null,
   "baseline": false
@@ -47,10 +47,10 @@
  {
   "name": "Scroll.in",
   "url": "https://feeds.feedburner.com/ScrollinArticles.rss",
-  "ok": true,
-  "items": 100,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: junk after document element: line 1020, column 0",
   "baseline": false
  },
  {
@@ -209,19 +209,19 @@
  {
   "name": "Hakai Magazine",
   "url": "https://hakaimagazine.com/feed/",
-  "ok": true,
-  "items": 20,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: mismatched tag: line 93, column 2",
   "baseline": false
  },
  {
   "name": "Phys.org",
   "url": "https://phys.org/rss-feed/",
-  "ok": true,
-  "items": 30,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
   "baseline": false
  },
  {
@@ -373,7 +373,7 @@
   "url": "https://thetyee.ca/rss2.xml",
   "ok": true,
   "items": 21,
-  "undated_or_future": 4,
+  "undated_or_future": 0,
   "error": null,
   "baseline": false
  },
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 29,
+  "items": 22,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -489,7 +489,7 @@
   "name": "New York Times",
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
   "ok": true,
-  "items": 57,
+  "items": 58,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
