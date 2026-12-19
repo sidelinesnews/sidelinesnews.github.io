@@ -56,10 +56,10 @@
  {
   "name": "Rappler",
   "url": "https://www.rappler.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 10,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "error": null,
   "baseline": false
  },
  {
@@ -75,8 +75,8 @@
   "name": "Taipei Times",
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
-  "items": 51,
-  "undated_or_future": 0,
+  "items": 45,
+  "undated_or_future": 45,
   "error": null,
   "baseline": false
  },
@@ -209,10 +209,10 @@
  {
   "name": "Hakai Magazine",
   "url": "https://hakaimagazine.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: mismatched tag: line 93, column 2",
+  "error": null,
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 25,
+  "items": 26,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -534,7 +534,7 @@
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 11,
+  "items": 9,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
