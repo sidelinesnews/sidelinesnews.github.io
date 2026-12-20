@@ -11,28 +11,28 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 20,
   "undated_or_future": 0,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 4",
+  "error": null,
   "baseline": false
  },
  {
   "name": "Daily Maverick",
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
-  "items": 49,
-  "undated_or_future": 1,
+  "items": 50,
+  "undated_or_future": 4,
   "error": null,
   "baseline": false
  },
  {
   "name": "Premium Times",
   "url": "https://www.premiumtimesng.com/feed",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 15,
   "undated_or_future": 0,
-  "error": "ParseError: mismatched tag: line 37, column 2",
+  "error": null,
   "baseline": false
  },
  {
@@ -75,8 +75,8 @@
   "name": "Taipei Times",
   "url": "https://www.taipeitimes.com/xml/index.rss",
   "ok": true,
-  "items": 45,
-  "undated_or_future": 0,
+  "items": 50,
+  "undated_or_future": 50,
   "error": null,
   "baseline": false
  },
@@ -209,10 +209,10 @@
  {
   "name": "Hakai Magazine",
   "url": "https://hakaimagazine.com/feed/",
-  "ok": true,
-  "items": 20,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: mismatched tag: line 93, column 2",
   "baseline": false
  },
  {
@@ -471,7 +471,7 @@
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 24,
+  "items": 22,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -489,7 +489,7 @@
   "name": "New York Times",
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
   "ok": true,
-  "items": 58,
+  "items": 57,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -534,7 +534,7 @@
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 7,
+  "items": 9,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
