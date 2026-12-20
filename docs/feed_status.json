@@ -14,7 +14,7 @@
   "ok": false,
   "items": 0,
   "undated_or_future": 0,
-  "error": "ParseError: not well-formed (invalid token): line 1, column 1",
+  "error": "ParseError: not well-formed (invalid token): line 1, column 4",
   "baseline": false
  },
  {
@@ -22,7 +22,7 @@
   "url": "https://www.dailymaverick.co.za/dmrss/",
   "ok": true,
   "items": 49,
-  "undated_or_future": 0,
+  "undated_or_future": 1,
   "error": null,
   "baseline": false
  },
@@ -461,17 +461,17 @@
  {
   "name": "The Beaverton",
   "url": "https://www.thebeaverton.com/feed/",
-  "ok": true,
-  "items": 10,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "HTTPError: HTTP Error 404: Not Found",
   "baseline": false
  },
  {
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 23,
+  "items": 24,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -489,7 +489,7 @@
   "name": "New York Times",
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
   "ok": true,
-  "items": 56,
+  "items": 58,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -534,7 +534,7 @@
   "name": "Washington Post",
   "url": "https://feeds.washingtonpost.com/rss/world",
   "ok": true,
-  "items": 9,
+  "items": 7,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -551,10 +551,10 @@
  {
   "name": "Reuters",
   "url": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 100,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "error": null,
   "baseline": true
  }
 ]
