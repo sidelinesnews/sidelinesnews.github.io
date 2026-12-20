@@ -11,10 +11,10 @@
  {
   "name": "Middle East Eye",
   "url": "https://www.middleeasteye.net/rss",
-  "ok": true,
-  "items": 20,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: not well-formed (invalid token): line 1, column 1",
   "baseline": false
  },
  {
@@ -29,17 +29,17 @@
  {
   "name": "Premium Times",
   "url": "https://www.premiumtimesng.com/feed",
-  "ok": true,
-  "items": 15,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "ParseError: mismatched tag: line 37, column 2",
   "baseline": false
  },
  {
   "name": "AllAfrica",
   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
   "ok": true,
-  "items": 33,
+  "items": 30,
   "undated_or_future": 0,
   "error": null,
   "baseline": false
@@ -461,17 +461,17 @@
  {
   "name": "The Beaverton",
   "url": "https://www.thebeaverton.com/feed/",
-  "ok": false,
-  "items": 0,
+  "ok": true,
+  "items": 10,
   "undated_or_future": 0,
-  "error": "HTTPError: HTTP Error 404: Not Found",
+  "error": null,
   "baseline": false
  },
  {
   "name": "BBC",
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
   "ok": true,
-  "items": 22,
+  "items": 23,
   "undated_or_future": 0,
   "error": null,
   "baseline": true
@@ -551,10 +551,10 @@
  {
   "name": "Reuters",
   "url": "https://news.google.com/rss/search?q=site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-  "ok": true,
-  "items": 100,
+  "ok": false,
+  "items": 0,
   "undated_or_future": 0,
-  "error": null,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests",
   "baseline": true
  }
 ]
