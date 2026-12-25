@@ -1,31 +1,151 @@
 {
- "updated": "2026-12-25T01:20:23.769446+00:00",
+ "updated": "2026-12-25T10:33:30.527352+00:00",
  "meter": {
   "outlets": 38,
-  "regions": 9,
+  "regions": 10,
   "evenness": 99,
   "top_share": 3
  },
  "stories": [
   {
-   "title": "Wishing you a goutish Christmas",
-   "link": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/?edition=us",
-   "outlet": "UnHerd",
+   "title": "Everything to Look for When Buying a New Laptop Right Now",
+   "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9993
+  },
+  {
+   "title": "For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach",
+   "link": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
+   "outlet": "Kyiv Independent",
    "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9841
+   "score": 0.9969
   },
   {
-   "title": "Iran war live: US says Iran \u2018lying\u2019 about tankers hitting mines in Hormuz",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "title": "Christmas: Mbah urges Nigerians to embrace national unity, love",
+   "link": "https://www.premiumtimesng.com/promoted/934708-christmas-mbah-urges-nigerians-to-embrace-national-unity-love.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9931
+  },
+  {
+   "title": "Boebert heads to the exit, disappointed but with no regrets",
+   "link": "https://coloradosun.com/2026/12/25/boebert-heads-to-the-exit-with-no-regrets/",
+   "outlet": "The Colorado Sun",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.993
+  },
+  {
+   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
    "outlet": "Al Jazeera",
    "region": "Middle East",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9834
+   "score": 0.9918
+  },
+  {
+   "title": "In the language of home: Palanca Awards winners keep regional voices alive",
+   "link": "https://www.rappler.com/people/artists/palanca-awards-literature-winners-keep-regional-voices-languages-alive/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9808
+  },
+  {
+   "title": "Brickbat: Snitch Line",
+   "link": "https://reason.com/2026/12/25/brickbat-snitch-line/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9808
+  },
+  {
+   "title": "What Our Holiday Movies Say About Us",
+   "link": "https://thetyee.ca/Culture/2026/12/25/What-Holiday-Movies-Say-About-Us/",
+   "outlet": "The Tyee",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9767
+  },
+  {
+   "title": "\u2018Strange laughter\u2019: Zanzibar\u2019s small, furry elephant cousin could fall silent",
+   "link": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9578
+  },
+  {
+   "title": "Turkey Courts Global Influence in Year of Domestic Upheaval",
+   "link": "https://balkaninsight.com/2026/12/25/turkey-courts-global-influence-in-year-of-domestic-upheaval/bi/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9563
+  },
+  {
+   "title": "Falkland Islands\u2019 dispute, a barometer of Anglo American relations",
+   "link": "https://en.mercopress.com/2026/12/25/falkland-islands-dispute-a-barometer-of-anglo-american-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "outlet": "MercoPress",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.954
+  },
+  {
+   "title": "The Roads to Bethlehem",
+   "link": "https://www.theamericanconservative.com/the-roads-to-bethlehem/",
+   "outlet": "The American Conservative",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.935
+  },
+  {
+   "title": "Translating the Cambodia-Thailand ceasefire into lasting peace",
+   "link": "https://asiatimes.com/2026/12/translating-the-cambodia-thailand-ceasefire-into-lasting-peace/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9032
+  },
+  {
+   "title": "How Facebook saved my hometown",
+   "link": "https://unherd.com/2026/12/how-facebook-saved-my-hometown/?edition=us",
+   "outlet": "UnHerd",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8811
   },
   {
    "title": "QUIZ: Maverick Mind Quiz: 25 December 2026",
@@ -35,7 +155,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9834
+   "score": 0.8804
   },
   {
    "title": "Lai calls for \u2018peace through strength\u2019",
@@ -45,17 +165,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9834
+   "score": 0.8804
   },
   {
-   "title": "Not Tortious to Post YouTube Video That Includes Conversation with Homeless Man",
-   "link": "https://reason.com/volokh/2026/12/24/not-tortious-to-post-youtube-video-that-includes-conversation-with-homeless-man-2/",
-   "outlet": "Reason",
-   "region": "North America",
+   "title": "Tirudui ped: A bamboo voice that carries a community in India",
+   "link": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "outlet": "Global Voices",
+   "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9801
+   "score": 0.8804
   },
   {
    "title": "Hong Kong Customs arrests 7 over illicit weight-loss injections worth HK$2.31 million",
@@ -65,27 +185,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9774
-  },
-  {
-   "title": "Abiodun urges compassion, love, modesty at Christmas",
-   "link": "https://www.premiumtimesng.com/promoted/934632-abiodun-urges-compassion-love-modesty-at-christmas.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9716
-  },
-  {
-   "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-   "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9704
+   "score": 0.8753
   },
   {
    "title": "Hegseth Picks Loyalist Who Called Abortion \u201cDemonic Human Sacrifice\u201d to Run Pentagon Religious Office",
@@ -95,7 +195,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9558
+   "score": 0.8573
   },
   {
    "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
@@ -105,7 +205,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9479
+   "score": 0.8507
   },
   {
    "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
@@ -115,7 +215,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9403
+   "score": 0.8443
   },
   {
    "title": "The Paradox of Clint Eastwood",
@@ -125,7 +225,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9371
+   "score": 0.8416
   },
   {
    "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are \u2018Worth a Detour\u2019",
@@ -135,7 +235,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9367
+   "score": 0.8413
   },
   {
    "title": "MND Local San Miguel de Allende: New Costco, highway and airport projects advance",
@@ -145,7 +245,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9366
+   "score": 0.8412
   },
   {
    "title": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
@@ -155,7 +255,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9364
+   "score": 0.841
   },
   {
    "title": "Meduza reports on how Serbia\u2019s student movement inspired Russian-speaking emigrants to hold a leaderless assembly of their own in Belgrade",
@@ -165,7 +265,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9363
+   "score": 0.841
   },
   {
    "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
@@ -175,7 +275,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9281
+   "score": 0.8341
   },
   {
    "title": "Kwanlin D\u00fcn First Nation, Ta\u2019an Kw\u00e4ch\u2019\u00e4n Council back Whitehorse Power Centres project",
@@ -185,57 +285,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9237
-  },
-  {
-   "title": "Watch out for the groupthink of America\u2019s bipartisan China hawks",
-   "link": "https://asiatimes.com/2026/12/watch-out-for-the-groupthink-of-americas-bipartisan-china-hawks/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9226
-  },
-  {
-   "title": "'Who cares \u2014 it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-   "link": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9012
-  },
-  {
-   "title": "Judge extends ban on Colorado\u2019s trans sports law",
-   "link": "https://coloradosun.com/2026/12/24/judge-extends-ban-on-colorado-trans-sports-law/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9006
-  },
-  {
-   "title": "Kicillof and Milei in statistical tie ahead of 2027, Zentrix poll finds",
-   "link": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "outlet": "MercoPress",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.893
-  },
-  {
-   "title": "Iran War Day 300: Shocks from War Have Created a \u2018New Energy World,\u2019 Says IEA Chief",
-   "link": "https://www.theamericanconservative.com/iran-war-day-300-shocks-from-war-have-created-a-new-energy-world-says-iea-chief/",
-   "outlet": "The American Conservative",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8861
+   "score": 0.8304
   },
   {
    "title": "We nearly lost the \u2018anti-famine\u2019 kingnut tree. A quest to save it \u2014 and ourselves",
@@ -245,17 +295,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8725
-  },
-  {
-   "title": "Letter from Washington: Shifting US Political Faultlines Felt in the Balkans",
-   "link": "https://balkaninsight.com/2026/12/24/letter-from-washington-shifting-us-political-faultlines-felt-in-the-balkans/bi/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8718
+   "score": 0.7875
   },
   {
    "title": "Somalia: Somaliland Cabinet Approves $463.4 Million Budget for 2027",
@@ -265,7 +305,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8692
+   "score": 0.7847
   },
   {
    "title": "Kelp forests off San Diego coast perish in seas warmed by El Ni\u00f1o: \u2018It\u2019s as if you clear cut a rainforest\u2019",
@@ -275,7 +315,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8625
+   "score": 0.7792
   },
   {
    "title": "Where Will the Seized Billions from the Mekong Scam Compounds Go?",
@@ -285,17 +325,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8593
-  },
-  {
-   "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-   "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8479
+   "score": 0.7764
   },
   {
    "title": "Hurricanes in Hawai\u2018i Trigger First Payouts From Novel Coral Reef Insurance",
@@ -305,17 +335,117 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8338
+   "score": 0.7551
   },
   {
-   "title": "Doerkson Faces Financial Disclosure Questions",
-   "link": "https://thetyee.ca/News/2026/12/24/Doerkson-Financial-Disclosure-Questions/",
+   "title": "This Is What a Quantum Guitar Sounds Like",
+   "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.993
+  },
+  {
+   "title": "Police arrest three vigilantes over man\u2019s disappearance, death",
+   "link": "https://www.premiumtimesng.com/regional/north-central/934702-police-arrest-three-vigilantes-over-mans-disappearance-death.html",
+   "outlet": "Premium Times",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9895
+  },
+  {
+   "title": "The language of Jesus, on the lips of Syria\u2019s children",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9866
+  },
+  {
+   "title": "Drew Litton: A Broncos cardiac Christmas",
+   "link": "https://coloradosun.com/2026/12/25/drew-litton-denver-broncos-buffalo-bills-cardiac-christmas/",
+   "outlet": "The Colorado Sun",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9828
+  },
+  {
+   "title": "Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal",
+   "link": "https://reason.com/volokh/2026/12/25/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-90/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9748
+  },
+  {
+   "title": "The Tyee Podcast: How to Save a Big Tree",
+   "link": "https://thetyee.ca/Tyeenews/2026/12/25/Weekender-Podcast-How-Save-Big-Tree/",
    "outlet": "The Tyee",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8215
+   "score": 0.9747
+  },
+  {
+   "title": "Sarah Geronimo, Matteo Guidicelli announce their first child on Christmas Eve",
+   "link": "https://www.rappler.com/people/actors/sarah-geronimo-matteo-guidicelli-first-baby/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9688
+  },
+  {
+   "title": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+   "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.965
+  },
+  {
+   "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+   "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9571
+  },
+  {
+   "title": "Serbia Heads to Presidential Polls as Vucic\u2019s Once-Dominant Party Boycotts",
+   "link": "https://balkaninsight.com/2026/12/25/serbia-heads-to-presidential-polls-as-vucics-once-dominant-party-boycotts/bi/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9561
+  },
+  {
+   "title": "The Trump Administration\u2019s Gonzo Paul Ryanism",
+   "link": "https://www.theamericanconservative.com/the-trump-administrations-gonzo-paul-ryanism/",
+   "outlet": "The American Conservative",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9346
   },
   {
    "title": "What the Turkish barber boom tells us about broken Britain",
@@ -325,17 +455,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7562
-  },
-  {
-   "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
-   "link": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.749
+   "score": 0.6901
   },
   {
    "title": "City Shutdown Looms As Latest Effort To Pass Budget Fails During Heating Council Meeting",
@@ -345,17 +465,27 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7406
+   "score": 0.677
   },
   {
-   "title": "Cardinal Dolan: My father\u2019s Christmas lesson",
-   "link": "https://unherd.com/2026/12/my-fathers-christmas-lesson/?edition=us",
+   "title": "The US must not attack Cuba",
+   "link": "https://asiatimes.com/2026/12/the-us-must-not-attack-cuba/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8953
+  },
+  {
+   "title": "Wishing you a goutish Christmas",
+   "link": "https://unherd.com/2026/12/wishing-you-a-goutish-christmas/?edition=us",
    "outlet": "UnHerd",
    "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9839
+   "score": 0.881
   },
   {
    "title": "US House panel touts Taiwan\u2019s strategic role",
@@ -365,17 +495,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9834
-  },
-  {
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9788
+   "score": 0.8804
   },
   {
    "title": "Athletes run laps for days in Hong Kong edition of grueling endurance race",
@@ -385,37 +505,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9774
-  },
-  {
-   "title": "Free Exercise Rights, Privacy Rights, and Gender-Based Rooming Assignments on School-Sponsored Overnight Trips",
-   "link": "https://reason.com/volokh/2026/12/24/free-exercise-rights-privacy-rights-and-gender-based-rooming-assignments-on-school-sponsored-overnight-trips/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9766
-  },
-  {
-   "title": "Christmas: Wike deploys security agencies across FCT area councils",
-   "link": "https://www.premiumtimesng.com/news/more-news/934630-christmas-wike-deploys-security-agencies-across-fct-area-councils.html",
-   "outlet": "Premium Times",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9514
-  },
-  {
-   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9503
+   "score": 0.8753
   },
   {
    "title": "CHRISTMAS EVE KILLING: Police follow leads after Shauwn Mkhize\u2019s influencer stepdaughter is murdered in Joburg",
@@ -425,57 +515,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9491
-  },
-  {
-   "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
-   "link": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
-   "outlet": "The Intercept",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9429
-  },
-  {
-   "title": "Interoceanic Train will reopen to passengers in mid-2027, Sheinbaum says",
-   "link": "https://mexiconewsdaily.com/travel/interoceanic-train-will-reopen-to-passengers-in-mid-2027-sheinbaum-says/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9344
-  },
-  {
-   "title": "Russia\u2019s digital minister named his favorite blogger. Nine days later, the blogger released a video mocking the country\u2019s internet restrictions.",
-   "link": "https://meduza.io/en/news/2026/12/24/russia-s-digital-minister-named-his-favorite-blogger-nine-days-later-the-blogger-released-a-video-mocking-the-country-s-internet-restrictions",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9337
-  },
-  {
-   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-   "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-   "outlet": "Phys.org",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9253
-  },
-  {
-   "title": "The Cordero Coat of Arms in Madrid, Spain",
-   "link": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9253
+   "score": 0.8517
   },
   {
    "title": "Why we can\u2019t get enough of dystopian stories",
@@ -485,27 +525,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6927
+   "score": 0.637
   },
   {
-   "title": "High-ranking HKU faces digital and cross-border governance test",
-   "link": "https://asiatimes.com/2026/12/high-ranking-hku-faces-digital-and-cross-border-governance-test/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9224
-  },
-  {
-   "title": "Liberals have only acted on 6% of recommendations made by the special committee that protects animals in Canada.",
-   "link": "https://www.aptnnews.ca/national-news/liberals-have-only-acted-on-6-of-recommendations-made-by-the-special-committee-that-protects-animals-in-canada/",
-   "outlet": "APTN News",
+   "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+   "link": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+   "outlet": "The Intercept",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9178
+   "score": 0.8464
   },
   {
    "title": "The Year Mathematics Changed Forever",
@@ -515,37 +545,47 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6876
+   "score": 0.6327
   },
   {
-   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-   "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8984
-  },
-  {
-   "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-   "link": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "outlet": "MercoPress",
+   "title": "Interoceanic Train will reopen to passengers in mid-2027, Sheinbaum says",
+   "link": "https://mexiconewsdaily.com/travel/interoceanic-train-will-reopen-to-passengers-in-mid-2027-sheinbaum-says/",
+   "outlet": "Mexico News Daily",
    "region": "Latin America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8909
+   "score": 0.8393
   },
   {
-   "title": "What to do in Colorado this week: Denver comedians gather to roast the political and pop culture moments this year",
-   "link": "https://coloradosun.com/2026/12/24/what-to-do-in-colorado-this-week-comedy-roast-2026/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
+   "title": "Russia\u2019s digital minister named his favorite blogger. Nine days later, the blogger released a video mocking the country\u2019s internet restrictions.",
+   "link": "https://meduza.io/en/news/2026/12/24/russia-s-digital-minister-named-his-favorite-blogger-nine-days-later-the-blogger-released-a-video-mocking-the-country-s-internet-restrictions",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8827
+   "score": 0.8388
+  },
+  {
+   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+   "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "outlet": "Phys.org",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8318
+  },
+  {
+   "title": "The Cordero Coat of Arms in Madrid, Spain",
+   "link": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+   "outlet": "Atlas Obscura",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8317
   },
   {
    "title": "How grassroots workers are taking back AI power",
@@ -555,57 +595,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6607
+   "score": 0.6102
   },
   {
-   "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
-   "link": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
+   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+   "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "outlet": "Good News Network",
+   "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8723
-  },
-  {
-   "title": "California Governor Gavin Newsom\u2019s complicated climate legacy",
-   "link": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
-   "outlet": "Grist",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.6533
-  },
-  {
-   "title": "Tanzania: Tanzania's Tourism Industry Prepares for a Cashless Future As Payment Rules Take Effect",
-   "link": "https://allafrica.com/stories/202612240508.html",
-   "outlet": "AllAfrica",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.869
-  },
-  {
-   "title": "There\u2019s too much at stake in California for Newsom to spurn Trump\u2019s education tax credit",
-   "link": "https://calmatters.org/commentary/2026/12/newsom-trump-education-tax-credit/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-   "outlet": "CalMatters",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8625
-  },
-  {
-   "title": "The Specter Haunting Scrooge",
-   "link": "https://jacobin.com/2026/12/scrooge-christmas-dickens-engels-labor",
-   "outlet": "Jacobin",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8587
+   "score": 0.8092
   }
  ]
 }
