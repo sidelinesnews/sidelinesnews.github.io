@@ -1,301 +1,111 @@
 {
- "updated": "2026-12-31T23:37:20.676089+00:00",
+ "updated": "2027-01-01T06:56:00.234519+00:00",
  "meter": {
-  "outlets": 38,
+  "outlets": 37,
   "regions": 10,
   "evenness": 99,
   "top_share": 3
  },
  "stories": [
   {
-   "title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
-   "outlet": "Middle East Eye",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9983
-  },
-  {
-   "title": "Japan enters 2027 with no relief from China\u2019s rare earths squeeze",
-   "link": "https://asiatimes.com/2027/01/japan-enters-2027-with-no-relief-from-chinas-rare-earths-squeeze/",
-   "outlet": "Asia Times",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9871
-  },
-  {
-   "title": "Collin County Democrat wants Texas House to settle recount after losing by five votes",
-   "link": "https://feeds.texastribune.org/link/16799/17579542/texas-house-district-61-brittany-black-keresa-richardson-second-recount",
-   "outlet": "Texas Tribune",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9778
-  },
-  {
-   "title": "The 5th Circuit Mulls a Texas Law That Vaguely Aims To Protect Minors From 'Harmful Material' on Social Media",
-   "link": "https://reason.com/2026/12/31/the-5th-circuit-mulls-a-texas-law-that-vaguely-aims-to-protect-minors-from-harmful-material-on-social-media/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9751
-  },
-  {
-   "title": "Mexico is set to miss its 2026 tax target despite higher revenue",
-   "link": "https://mexiconewsdaily.com/business/mexico-tax-revenue-2026-grows-but-misses-target/",
-   "outlet": "Mexico News Daily",
-   "region": "Latin America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9732
-  },
-  {
-   "title": "Black bear reports more than double in 2026, triple the 7-year average",
-   "link": "https://coloradosun.com/2026/12/31/colorado-black-bear-reports-triple-in-2026/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9666
-  },
-  {
-   "title": "The World Upon Lula\u2019s Shoulders",
-   "link": "https://jacobin.com/2027/01/the-world-upon-lulas-shoulders",
-   "outlet": "Jacobin",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9639
-  },
-  {
-   "title": "Preserving the past, shaping the future: Narendra Raj Prasai\u2019s journey through Nepali literature",
-   "link": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
-   "outlet": "Global Voices",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9633
-  },
-  {
-   "title": "Colombian president warns of \u2018intensified offensive\u2019 after new drone attack",
-   "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9629
-  },
-  {
-   "title": "John Kelly Will Remain On Chicago Mayoral Ballot After Residency Challenge",
-   "link": "https://blockclubchicago.org/2026/12/31/john-kelly-will-remain-on-chicago-mayoral-ballot-after-residency-challenge/",
-   "outlet": "Block Club Chicago",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9472
-  },
-  {
-   "title": "Turning plants into efficient biofactories",
-   "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
-   "outlet": "Phys.org",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9333
-  },
-  {
-   "title": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
-   "link": "https://kyivindependent.com/russian-fpv-drone-kills-33-year-old-civic-activist-fighting-on-ukraines-front-line/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9288
-  },
-  {
-   "title": "The best New Year\u2019s Eve is often the one you can\u2019t go back to. Meduza\u2019s readers tell their holiday stories.",
-   "link": "https://meduza.io/en/feature/2026/12/31/the-best-new-year-s-eve-is-often-the-one-you-can-t-go-back-to-meduza-s-readers-tell-their-holiday-stories",
-   "outlet": "Meduza (English)",
-   "region": "Russia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9268
-  },
-  {
-   "title": "The Silo House in Berlin, Germany",
-   "link": "https://www.atlasobscura.com/places/the-silo-house",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9222
-  },
-  {
-   "title": "Liberia: Liberia Held the Gavel as the United Nations Made History",
-   "link": "https://allafrica.com/stories/202612310483.html",
-   "outlet": "AllAfrica",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9209
-  },
-  {
-   "title": "Private Landowners in South Africa\u2019s \u2018Flower Kingdom\u2019 Volunteer Their Properties to Conservation",
-   "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
-   "outlet": "Good News Network",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9168
-  },
-  {
-   "title": "TRADE POLICY: SA loses its Agoa benefits in 2027, but the trade door is still open",
-   "link": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/",
-   "outlet": "Daily Maverick",
-   "region": "Africa",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9148
-  },
-  {
-   "title": "Nepal\u2019s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
-   "link": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+   "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+   "link": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
    "outlet": "Mongabay",
    "region": "Global",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9103
+   "score": 0.997
   },
   {
-   "title": "China\u2019s Expanding Hollywood Censorship, From \u2018Kundun\u2019 to \u2018Dune\u2019",
-   "link": "https://thediplomat.com/2027/01/chinas-expanding-hollywood-censorship-from-kundun-to-dune/",
-   "outlet": "The Diplomat",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9055
-  },
-  {
-   "title": "Our best articles of 2026",
-   "link": "https://www.spiked-online.com/2026/12/31/our-best-articles-of-2026/",
-   "outlet": "Spiked",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8746
-  },
-  {
-   "title": "Bosnian Serb Interior Ministry Ex-Official Charged with War Crimes",
-   "link": "https://balkaninsight.com/2026/12/31/bosnian-serb-interior-ministry-ex-official-charged-with-war-crimes/bi/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8731
-  },
-  {
-   "title": "6 App Settings I Changed for a Better New Year",
-   "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8697
-  },
-  {
-   "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
-   "link": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
-   "outlet": "The Intercept",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8598
-  },
-  {
-   "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
-   "link": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
-   "outlet": "ProPublica",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.85
-  },
-  {
-   "title": "The Caviar Industry\u2019s Criminal Underbelly",
-   "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
-   "outlet": "Inside Climate News",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.85
-  },
-  {
-   "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-   "link": "https://hongkongfp.com/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
-   "outlet": "Hong Kong Free Press",
-   "region": "East Asia",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8381
-  },
-  {
-   "title": "Last Day! Help Us Reach 650 New Tyee Builders by Midnight",
-   "link": "https://thetyee.ca/Tyeenews/2026/12/31/Last-Day-New-Tyee-Builders/",
-   "outlet": "The Tyee",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8374
-  },
-  {
-   "title": "In welcoming 2027, Sotto vows he won\u2019t be a burden to Marcos",
-   "link": "https://www.rappler.com/philippines/tito-sotto-vows-not-burden-ferdinand-marcos-jr/",
+   "title": "2026: The year the Lopez empire was redrawn",
+   "link": "https://www.rappler.com/business/year-lopez-family-empire-redrawn-2026/",
    "outlet": "Rappler",
    "region": "Southeast Asia",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.832
+   "score": 0.9939
   },
   {
-   "title": "The Year in Cheer",
-   "link": "https://reasonstobecheerful.world/year-in-cheer-2026/",
-   "outlet": "Reasons to be Cheerful",
-   "region": "Global",
+   "title": "Week in Review: After the Upheavals, Where Next?",
+   "link": "https://balkaninsight.com/2027/01/01/week-in-review-after-the-upheavals-where-next/bi/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8313
+   "score": 0.9896
+  },
+  {
+   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9889
+  },
+  {
+   "title": "On Cuba, What Would Pat Buchanan Do?",
+   "link": "https://www.theamericanconservative.com/on-cuba-what-would-pat-buchanan-do/",
+   "outlet": "The American Conservative",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9773
+  },
+  {
+   "title": "Xi says \u2018historic\u2019 meeting with Trump, Putin positive for global stability",
+   "link": "https://hongkongfp.com/2027/01/01/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability/",
+   "outlet": "Hong Kong Free Press",
+   "region": "East Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9613
+  },
+  {
+   "title": "Ukraine brought home 3,738 people from Russian captivity in 2026, Zelensky says in New Year's address",
+   "link": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9545
+  },
+  {
+   "title": "Tingting Liu's LinkedIn Post is 100% AI",
+   "link": "https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9535
+  },
+  {
+   "title": "Granbury officials targeted for recall after data center vote to resign",
+   "link": "https://feeds.texastribune.org/link/16799/17579638/granbury-city-council-mayor-resignations-recall-data-center",
+   "outlet": "Texas Tribune",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9341
+  },
+  {
+   "title": "Inside a \u2018rape\u2019 kangaroo court at Cornell",
+   "link": "https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us",
+   "outlet": "UnHerd",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9216
   },
   {
    "title": "Trump signs law to expedite Taiwan arms sales",
@@ -305,17 +115,217 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8096
+   "score": 0.9188
   },
   {
-   "title": "As the Trump Era Wanes, the Right\u2019s Future Grows Uncertain",
-   "link": "https://www.theamericanconservative.com/as-the-trump-era-wanes-the-rights-future-grows-uncertain/",
-   "outlet": "The American Conservative",
+   "title": "Japan enters 2027 with no relief from China\u2019s rare earths squeeze",
+   "link": "https://asiatimes.com/2027/01/japan-enters-2027-with-no-relief-from-chinas-rare-earths-squeeze/",
+   "outlet": "Asia Times",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9035
+  },
+  {
+   "title": "Mexico is set to miss its 2026 tax target despite higher revenue",
+   "link": "https://mexiconewsdaily.com/business/mexico-tax-revenue-2026-grows-but-misses-target/",
+   "outlet": "Mexico News Daily",
+   "region": "Latin America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8914
+  },
+  {
+   "title": "Black bear reports more than double in 2026, triple the 7-year average",
+   "link": "https://coloradosun.com/2026/12/31/colorado-black-bear-reports-triple-in-2026/",
+   "outlet": "The Colorado Sun",
    "region": "North America",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8049
+   "score": 0.8856
+  },
+  {
+   "title": "The World Upon Lula\u2019s Shoulders",
+   "link": "https://jacobin.com/2027/01/the-world-upon-lulas-shoulders",
+   "outlet": "Jacobin",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8833
+  },
+  {
+   "title": "Preserving the past, shaping the future: Narendra Raj Prasai\u2019s journey through Nepali literature",
+   "link": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+   "outlet": "Global Voices",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8828
+  },
+  {
+   "title": "John Kelly Will Remain On Chicago Mayoral Ballot After Residency Challenge",
+   "link": "https://blockclubchicago.org/2026/12/31/john-kelly-will-remain-on-chicago-mayoral-ballot-after-residency-challenge/",
+   "outlet": "Block Club Chicago",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8688
+  },
+  {
+   "title": "Turning plants into efficient biofactories",
+   "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+   "outlet": "Phys.org",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8567
+  },
+  {
+   "title": "Don\u2019t Be Fooled by Political Gridlock \u2013 Taiwanese Will Fight for Taiwan",
+   "link": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
+   "outlet": "The Diplomat",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8543
+  },
+  {
+   "title": "The best New Year\u2019s Eve is often the one you can\u2019t go back to. Meduza\u2019s readers tell their holiday stories.",
+   "link": "https://meduza.io/en/feature/2026/12/31/the-best-new-year-s-eve-is-often-the-one-you-can-t-go-back-to-meduza-s-readers-tell-their-holiday-stories",
+   "outlet": "Meduza (English)",
+   "region": "Russia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8511
+  },
+  {
+   "title": "The Silo House in Berlin, Germany",
+   "link": "https://www.atlasobscura.com/places/the-silo-house",
+   "outlet": "Atlas Obscura",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8471
+  },
+  {
+   "title": "Liberia: Liberia Held the Gavel as the United Nations Made History",
+   "link": "https://allafrica.com/stories/202612310483.html",
+   "outlet": "AllAfrica",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8459
+  },
+  {
+   "title": "Private Landowners in South Africa\u2019s \u2018Flower Kingdom\u2019 Volunteer Their Properties to Conservation",
+   "link": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "outlet": "Good News Network",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8423
+  },
+  {
+   "title": "TRADE POLICY: SA loses its Agoa benefits in 2027, but the trade door is still open",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/",
+   "outlet": "Daily Maverick",
+   "region": "Africa",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8406
+  },
+  {
+   "title": "Our best articles of 2026",
+   "link": "https://www.spiked-online.com/2026/12/31/our-best-articles-of-2026/",
+   "outlet": "Spiked",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8057
+  },
+  {
+   "title": "6 App Settings I Changed for a Better New Year",
+   "link": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+   "outlet": "WIRED",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8014
+  },
+  {
+   "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
+   "link": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
+   "outlet": "The Intercept",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7928
+  },
+  {
+   "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
+   "link": "https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho",
+   "outlet": "ProPublica",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7844
+  },
+  {
+   "title": "The Caviar Industry\u2019s Criminal Underbelly",
+   "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+   "outlet": "Inside Climate News",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7844
+  },
+  {
+   "title": "Last Day! Help Us Reach 650 New Tyee Builders by Midnight",
+   "link": "https://thetyee.ca/Tyeenews/2026/12/31/Last-Day-New-Tyee-Builders/",
+   "outlet": "The Tyee",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7734
+  },
+  {
+   "title": "The Year in Cheer",
+   "link": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "outlet": "Reasons to be Cheerful",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.7681
+  },
+  {
+   "title": "Power, Money and Influence: What BIRN Investigated in 2026",
+   "link": "https://balkaninsight.com/2027/01/01/power-money-and-influence-what-birn-investigated-in-2026/uncategorized/",
+   "outlet": "Balkan Insight",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9895
   },
   {
    "title": "Happy New Year to all our readers!",
@@ -325,17 +335,57 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7998
+   "score": 0.7407
   },
   {
-   "title": "2027: the year AI takes over",
-   "link": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/?edition=us",
-   "outlet": "UnHerd",
-   "region": "Europe",
+   "title": "Ukraine\u2019s Zelenskyy urges country to stand strong against Russia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "outlet": "Al Jazeera",
+   "region": "Middle East",
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.763
+   "score": 0.9873
+  },
+  {
+   "title": "\u2018What are we supposed to live on?\u2019 Residents of Chilean town react to rare-earth mining plans",
+   "link": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+   "outlet": "Mongabay",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.982
+  },
+  {
+   "title": "Rubio Owns the Cuba Intervention\u2014And Its Political Consequences",
+   "link": "https://www.theamericanconservative.com/rubio-owns-the-cuba-intervention-and-its-political-consequences/",
+   "outlet": "The American Conservative",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9773
+  },
+  {
+   "title": "It\u2019s time to act. While we still can.",
+   "link": "https://www.rappler.com/voices/thought-leaders/maria-ressa-response-pope-leo-message-world-day-peace-2026/",
+   "outlet": "Rappler",
+   "region": "Southeast Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9762
+  },
+  {
+   "title": "The 2026 Year End Report",
+   "link": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/",
+   "outlet": "Reason",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9515
   },
   {
    "title": "From past-due to forgiven: inside North Carolina\u2019s massive medical debt reset",
@@ -345,7 +395,17 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7626
+   "score": 0.7084
+  },
+  {
+   "title": "2026 In Pictures: Landmark sentences, deadly fire tributes and the final bow of a harbour icon",
+   "link": "https://hongkongfp.com/2027/01/01/2026-in-pictures-landmark-sentences-deadly-fire-tributes-and-the-final-bow-of-a-harbour-icon/",
+   "outlet": "Hong Kong Free Press",
+   "region": "East Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.928
   },
   {
    "title": "Chief of remote N.W.T. First Nation calls for full-time nurse, police after Christmas Eve killing",
@@ -355,7 +415,37 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.7453
+   "score": 0.6934
+  },
+  {
+   "title": "Harry Potter has re-enchanted Britain",
+   "link": "https://unherd.com/2027/01/harry-potter-has-re-enchanted-britain/?edition=us",
+   "outlet": "UnHerd",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9195
+  },
+  {
+   "title": "Taiwan to experience colder weather for seven days",
+   "link": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870426",
+   "outlet": "Taipei Times",
+   "region": "East Asia",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.9188
+  },
+  {
+   "title": "Collin County Democrat wants Texas House to settle recount after losing by five votes",
+   "link": "https://feeds.texastribune.org/link/16799/17579542/texas-house-district-61-brittany-black-keresa-richardson-second-recount",
+   "outlet": "Texas Tribune",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8954
   },
   {
    "title": "Year in review: For whom the pendulum swings",
@@ -365,37 +455,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9771
-  },
-  {
-   "title": "Qatari emir, Trump discuss efforts to de-escalate tensions, statement says",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/qatari-emir-trump-discuss-efforts-de-escalate-tensions-statement-says",
-   "outlet": "Middle East Eye",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9701
-  },
-  {
-   "title": "Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-   "link": "https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/",
-   "outlet": "Reason",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9694
-  },
-  {
-   "title": "Gurez avalanche in Kashmir region reported days after it struck",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-   "outlet": "Al Jazeera",
-   "region": "Middle East",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9619
+   "score": 0.8947
   },
   {
    "title": "Federal authorities arrest alleged Chapitos operator tied to Mazatl\u00e1n killings",
@@ -405,17 +465,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9593
-  },
-  {
-   "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
-   "link": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
-   "outlet": "Phys.org",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9259
+   "score": 0.8793
   },
   {
    "title": "The new California laws that could affect your life in 2027",
@@ -425,7 +475,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6902
+   "score": 0.6455
   },
   {
    "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
@@ -435,7 +485,27 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6897
+   "score": 0.6451
+  },
+  {
+   "title": "Russian FPV drone kills 33-year-old civic activist fighting on Ukraine's front line",
+   "link": "https://kyivindependent.com/russian-fpv-drone-kills-33-year-old-civic-activist-fighting-on-ukraines-front-line/",
+   "outlet": "Kyiv Independent",
+   "region": "Europe",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8528
+  },
+  {
+   "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+   "link": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+   "outlet": "Phys.org",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8503
   },
   {
    "title": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
@@ -445,67 +515,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.9147
-  },
-  {
-   "title": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
-   "link": "https://kyivindependent.com/russia-loses-nearly-100-000-more-troops-in-2026-than-in-2025-military-says/",
-   "outlet": "Kyiv Independent",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.911
-  },
-  {
-   "title": "Capital Is a Political Idea",
-   "link": "https://jacobin.com/2026/12/political-theory-economic-science-capital",
-   "outlet": "Jacobin",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9083
-  },
-  {
-   "title": "What the US Strike on Cuba Means for Taiwan",
-   "link": "https://thediplomat.com/2027/01/what-the-us-strike-on-cuba-means-for-taiwan/",
-   "outlet": "The Diplomat",
-   "region": "Asia-Pacific",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9041
-  },
-  {
-   "title": "Chigusa Records Listening Room in Yokohama, Japan",
-   "link": "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
-   "outlet": "Atlas Obscura",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9006
-  },
-  {
-   "title": "What to do in Colorado this week: 6 very Colorado ways to spend New Year\u2019s Eve",
-   "link": "https://coloradosun.com/2026/12/31/what-to-do-in-colorado-this-week-new-years-eve/",
-   "outlet": "The Colorado Sun",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.9006
-  },
-  {
-   "title": "\u2018Fires Happen,\u2019 Landlord\u2019s Lawyer Says After Blaze Displaces Uptown Tenants",
-   "link": "https://blockclubchicago.org/2026/12/31/uptown-tenants-scramble-after-fire-destroys-building-and-management-tells-them-to-leave-fires-happen/",
-   "outlet": "Block Club Chicago",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8979
+   "score": 0.8405
   },
   {
    "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
@@ -515,7 +525,57 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.6711
+   "score": 0.629
+  },
+  {
+   "title": "Capital Is a Political Idea",
+   "link": "https://jacobin.com/2026/12/political-theory-economic-science-capital",
+   "outlet": "Jacobin",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.835
+  },
+  {
+   "title": "China\u2019s Expanding Hollywood Censorship, From \u2018Kundun\u2019 to \u2018Dune\u2019",
+   "link": "https://thediplomat.com/2027/01/chinas-expanding-hollywood-censorship-from-kundun-to-dune/",
+   "outlet": "The Diplomat",
+   "region": "Asia-Pacific",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8326
+  },
+  {
+   "title": "Chigusa Records Listening Room in Yokohama, Japan",
+   "link": "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
+   "outlet": "Atlas Obscura",
+   "region": "Global",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8283
+  },
+  {
+   "title": "What to do in Colorado this week: 6 very Colorado ways to spend New Year\u2019s Eve",
+   "link": "https://coloradosun.com/2026/12/31/what-to-do-in-colorado-this-week-new-years-eve/",
+   "outlet": "The Colorado Sun",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.8283
+  },
+  {
+   "title": "\u2018Fires Happen,\u2019 Landlord\u2019s Lawyer Says After Blaze Displaces Uptown Tenants",
+   "link": "https://blockclubchicago.org/2026/12/31/uptown-tenants-scramble-after-fire-destroys-building-and-management-tells-them-to-leave-fires-happen/",
+   "outlet": "Block Club Chicago",
+   "region": "North America",
+   "also": [],
+   "mainstream": [],
+   "rarity": 1.0,
+   "score": 0.826
   },
   {
    "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
@@ -525,7 +585,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8901
+   "score": 0.8192
   },
   {
    "title": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
@@ -535,7 +595,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.8763
+   "score": 0.8072
   },
   {
    "title": "SUSTAINABLE FASHION: Dunusa\u2019s thrift culture survives evictions, but traders struggle to adapt",
@@ -545,67 +605,7 @@
    "also": [],
    "mainstream": [],
    "rarity": 1.0,
-   "score": 0.875
-  },
-  {
-   "title": "\u2018This is Indigenous sovereignty at work\u2019: A new model for conservation in Canada\u2019s North",
-   "link": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
-   "outlet": "Mongabay",
-   "region": "Global",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8744
-  },
-  {
-   "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
-   "link": "https://www.wired.com/review/razer-basilisk-v4-pro/",
-   "outlet": "WIRED",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8647
-  },
-  {
-   "title": "Texas 2026: Year in Photos",
-   "link": "https://feeds.texastribune.org/link/16799/17579267/texas-2026-year-in-photos",
-   "outlet": "Texas Tribune",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8598
-  },
-  {
-   "title": "The Year Flamingos Stalked the Streets of Albania\u2019s Capital",
-   "link": "https://balkaninsight.com/2026/12/31/the-year-flamingos-stalked-the-streets-of-albanias-capital/bi/",
-   "outlet": "Balkan Insight",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8507
-  },
-  {
-   "title": "Jason Arday: the making of a martyr",
-   "link": "https://www.spiked-online.com/2026/12/31/jason-arday-the-making-of-a-martyr/",
-   "outlet": "Spiked",
-   "region": "Europe",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.8502
-  },
-  {
-   "title": "Trump\u2019s Red Scare Suffers Another Defeat. Let\u2019s Make 2027 the Year of Many More.",
-   "link": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-   "outlet": "The Intercept",
-   "region": "North America",
-   "also": [],
-   "mainstream": [],
-   "rarity": 1.0,
-   "score": 0.85
+   "score": 0.806
   }
  ]
 }
